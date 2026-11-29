@@ -16894,6 +16894,456 @@
           "source_url": null
         }
       }
+    },
+    {
+      "id": "pfj-737",
+      "property_name": "Flying J Travel Center #737",
+      "name": "Flying J Travel Center #737 — RV dump station",
+      "operator": "Pilot Flying J",
+      "source_type": "travel_center_operator",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "San Antonio",
+      "address": {
+        "street": "1815 N Foster Rd",
+        "city": "San Antonio",
+        "region": "TX",
+        "postal_code": "78244",
+        "country": "US",
+        "precision": "Operator property address (I-10, Exit 583); verify the dump-station entrance."
+      },
+      "last_checked": "2026-11-29",
+      "verification_scope": "Official operator lists the dump-station amenity for this location. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://pilotcompany.com/locations/us/tx/san-antonio/1815-n-foster-rd",
+      "operator_url": "https://pilotcompany.com/locations/us/tx/san-antonio/1815-n-foster-rd",
+      "sources": [
+        {
+          "url": "https://pilotcompany.com/locations/us/tx/san-antonio/1815-n-foster-rd",
+          "snapshot": "research/pfj-737-2026-11-29.txt",
+          "sha256": "9eaef5f711cceade6b5d531a97409de64d0f5e31949c44403ee9742e6c2b596a",
+          "capture_method": "Direct HTTPS request to the public operator location page on 2026-11-29; the page's own location record (address, status, amenities) frozen as text.",
+          "type": "travel_center_operator",
+          "supports": [
+            "dump_station",
+            "location"
+          ],
+          "evidence": "Location-specific amenities list: RV Dump Station. Store hours and general payment types are not assumed to apply to dumping."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "pfj-729",
+      "property_name": "Flying J Travel Center #729",
+      "name": "Flying J Travel Center #729 — RV dump station",
+      "operator": "Pilot Flying J",
+      "source_type": "travel_center_operator",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Houston",
+      "address": {
+        "street": "15919 North Fwy",
+        "city": "Houston",
+        "region": "TX",
+        "postal_code": "77090",
+        "country": "US",
+        "precision": "Operator property address (I-45, Exit 64); verify the dump-station entrance."
+      },
+      "last_checked": "2026-11-29",
+      "verification_scope": "Official operator lists the dump-station amenity for this location. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://pilotcompany.com/locations/us/tx/houston/15919-north-fwy",
+      "operator_url": "https://pilotcompany.com/locations/us/tx/houston/15919-north-fwy",
+      "sources": [
+        {
+          "url": "https://pilotcompany.com/locations/us/tx/houston/15919-north-fwy",
+          "snapshot": "research/pfj-729-2026-11-29.txt",
+          "sha256": "abc33bc1a5c2f3cbd148d9daf431b5e5eb40d93264f748880e562abde8fd9e67",
+          "capture_method": "Direct HTTPS request to the public operator location page on 2026-11-29; the page's own location record (address, status, amenities) frozen as text.",
+          "type": "travel_center_operator",
+          "supports": [
+            "dump_station",
+            "location"
+          ],
+          "evidence": "Location-specific amenities list: RV Dump Station. Store hours and general payment types are not assumed to apply to dumping."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "pfj-730",
+      "property_name": "Flying J Travel Center #730",
+      "name": "Flying J Travel Center #730 — RV dump station",
+      "operator": "Pilot Flying J",
+      "source_type": "travel_center_operator",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Laredo",
+      "address": {
+        "street": "1011 Beltway Pkwy",
+        "city": "Laredo",
+        "region": "TX",
+        "postal_code": "78045",
+        "country": "US",
+        "precision": "Operator property address (I-35, Exit 12B/13); verify the dump-station entrance."
+      },
+      "last_checked": "2026-11-29",
+      "verification_scope": "Official operator lists the dump-station amenity for this location. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://pilotcompany.com/locations/us/tx/laredo/1011-beltway-pkwy",
+      "operator_url": "https://pilotcompany.com/locations/us/tx/laredo/1011-beltway-pkwy",
+      "sources": [
+        {
+          "url": "https://pilotcompany.com/locations/us/tx/laredo/1011-beltway-pkwy",
+          "snapshot": "research/pfj-730-2026-11-29.txt",
+          "sha256": "895ff720aa2d43144ea2ddc6358f3a3c1d12c033363b75bc836da932d52de9f1",
+          "capture_method": "Direct HTTPS request to the public operator location page on 2026-11-29; the page's own location record (address, status, amenities) frozen as text.",
+          "type": "travel_center_operator",
+          "supports": [
+            "dump_station",
+            "location"
+          ],
+          "evidence": "Location-specific amenities list: RV Dump Station. Store hours and general payment types are not assumed to apply to dumping."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "pfj-553",
+      "property_name": "Flying J Travel Center #553",
+      "name": "Flying J Travel Center #553 — RV dump station",
+      "operator": "Pilot Flying J",
+      "source_type": "travel_center_operator",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Fort Stockton",
+      "address": {
+        "street": "2571 N Front St",
+        "city": "Fort Stockton",
+        "region": "TX",
+        "postal_code": "79735",
+        "country": "US",
+        "precision": "Operator property address (I-10, Exit 259); verify the dump-station entrance."
+      },
+      "last_checked": "2026-11-29",
+      "verification_scope": "Official operator lists the dump-station amenity for this location. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://pilotcompany.com/locations/us/tx/fort-stockton/2571-n-front-st",
+      "operator_url": "https://pilotcompany.com/locations/us/tx/fort-stockton/2571-n-front-st",
+      "sources": [
+        {
+          "url": "https://pilotcompany.com/locations/us/tx/fort-stockton/2571-n-front-st",
+          "snapshot": "research/pfj-553-2026-11-29.txt",
+          "sha256": "531093c2053508f9e88c9013198b65c683e129d5f64c5dbc0c72599966f2d1cb",
+          "capture_method": "Direct HTTPS request to the public operator location page on 2026-11-29; the page's own location record (address, status, amenities) frozen as text.",
+          "type": "travel_center_operator",
+          "supports": [
+            "dump_station",
+            "location"
+          ],
+          "evidence": "Location-specific amenities list: RV Dump Station. Store hours and general payment types are not assumed to apply to dumping."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "pfj-728",
+      "property_name": "Flying J Travel Center #728",
+      "name": "Flying J Travel Center #728 — RV dump station",
+      "operator": "Pilot Flying J",
+      "source_type": "travel_center_operator",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "El Paso",
+      "address": {
+        "street": "1301 Horizon Blvd",
+        "city": "El Paso",
+        "region": "TX",
+        "postal_code": "79928",
+        "country": "US",
+        "precision": "Operator property address (I-10, Exit 37); verify the dump-station entrance."
+      },
+      "last_checked": "2026-11-29",
+      "verification_scope": "Official operator lists the dump-station amenity for this location. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://pilotcompany.com/locations/us/tx/el-paso/1301-horizon-blvd",
+      "operator_url": "https://pilotcompany.com/locations/us/tx/el-paso/1301-horizon-blvd",
+      "sources": [
+        {
+          "url": "https://pilotcompany.com/locations/us/tx/el-paso/1301-horizon-blvd",
+          "snapshot": "research/pfj-728-2026-11-29.txt",
+          "sha256": "2cf99199dce1e3af736053da1609a167453db859f519105117028c9977b6f928",
+          "capture_method": "Direct HTTPS request to the public operator location page on 2026-11-29; the page's own location record (address, status, amenities) frozen as text.",
+          "type": "travel_center_operator",
+          "supports": [
+            "dump_station",
+            "location"
+          ],
+          "evidence": "Location-specific amenities list: RV Dump Station. Store hours and general payment types are not assumed to apply to dumping."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "pfj-739",
+      "property_name": "Pilot Travel Center #739",
+      "name": "Pilot Travel Center #739 — RV dump station",
+      "operator": "Pilot Flying J",
+      "source_type": "travel_center_operator",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Waco",
+      "address": {
+        "street": "2409 S New Rd",
+        "city": "Waco",
+        "region": "TX",
+        "postal_code": "76711",
+        "country": "US",
+        "precision": "Operator property address (I-35, Exit 331); verify the dump-station entrance."
+      },
+      "last_checked": "2026-11-29",
+      "verification_scope": "Official operator lists the dump-station amenity for this location. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://pilotcompany.com/locations/us/tx/waco/2409-s-new-rd",
+      "operator_url": "https://pilotcompany.com/locations/us/tx/waco/2409-s-new-rd",
+      "sources": [
+        {
+          "url": "https://pilotcompany.com/locations/us/tx/waco/2409-s-new-rd",
+          "snapshot": "research/pfj-739-2026-11-29.txt",
+          "sha256": "6eb5c60250a2b5fd0dd1cecd31066909a090ec62127c508766a4222a958efaaa",
+          "capture_method": "Direct HTTPS request to the public operator location page on 2026-11-29; the page's own location record (address, status, amenities) frozen as text.",
+          "type": "travel_center_operator",
+          "supports": [
+            "dump_station",
+            "location"
+          ],
+          "evidence": "Location-specific amenities list: RV Dump Station. Store hours and general payment types are not assumed to apply to dumping."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
     }
   ]
 }
