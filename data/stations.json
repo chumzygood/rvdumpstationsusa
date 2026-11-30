@@ -17344,6 +17344,606 @@
           "source_url": null
         }
       }
+    },
+    {
+      "id": "pfj-726",
+      "property_name": "Pilot Travel Center #726",
+      "name": "Pilot Travel Center #726 — RV dump station",
+      "operator": "Pilot Flying J",
+      "source_type": "travel_center_operator",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Dallas",
+      "address": {
+        "street": "7425 Bonnie View Rd",
+        "city": "Dallas",
+        "region": "TX",
+        "postal_code": "75241",
+        "country": "US",
+        "precision": "Operator property address (I-20, Exit 472); verify the dump-station entrance."
+      },
+      "last_checked": "2026-11-30",
+      "verification_scope": "Official operator lists the dump-station amenity for this location. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://pilotcompany.com/locations/us/tx/dallas/7425-bonnie-view-rd",
+      "operator_url": "https://pilotcompany.com/locations/us/tx/dallas/7425-bonnie-view-rd",
+      "sources": [
+        {
+          "url": "https://pilotcompany.com/locations/us/tx/dallas/7425-bonnie-view-rd",
+          "snapshot": "research/pfj-726-2026-11-30.txt",
+          "sha256": "5c09511a8657388bae62bd3d1e2e69bad17ac57c1fdb21c774e49d0d68be6607",
+          "capture_method": "Direct HTTPS request to the public operator location page on 2026-11-30; the page's own location record (address, status, amenities) frozen as text.",
+          "type": "travel_center_operator",
+          "supports": [
+            "dump_station",
+            "location"
+          ],
+          "evidence": "Location-specific amenities list: RV Dump Station. Store hours and general payment types are not assumed to apply to dumping."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "pfj-434",
+      "property_name": "Pilot Travel Center #434",
+      "name": "Pilot Travel Center #434 — RV dump station",
+      "operator": "Pilot Flying J",
+      "source_type": "travel_center_operator",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Fort Worth",
+      "address": {
+        "street": "2400 Alliance Gateway Fwy",
+        "city": "Fort Worth",
+        "region": "TX",
+        "postal_code": "76177",
+        "country": "US",
+        "precision": "Operator property address (I-35, Exit 65); verify the dump-station entrance."
+      },
+      "last_checked": "2026-11-30",
+      "verification_scope": "Official operator lists the dump-station amenity for this location. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://pilotcompany.com/locations/us/tx/fort-worth/2400-alliance-gateway-fwy",
+      "operator_url": "https://pilotcompany.com/locations/us/tx/fort-worth/2400-alliance-gateway-fwy",
+      "sources": [
+        {
+          "url": "https://pilotcompany.com/locations/us/tx/fort-worth/2400-alliance-gateway-fwy",
+          "snapshot": "research/pfj-434-2026-11-30.txt",
+          "sha256": "b8f4225af51c263c1f3300b5541cadb9ffdf13cdca64cf006cf7b6bc3a56a4e2",
+          "capture_method": "Direct HTTPS request to the public operator location page on 2026-11-30; the page's own location record (address, status, amenities) frozen as text.",
+          "type": "travel_center_operator",
+          "supports": [
+            "dump_station",
+            "location"
+          ],
+          "evidence": "Location-specific amenities list: RV Dump Station. Store hours and general payment types are not assumed to apply to dumping."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "pfj-436",
+      "property_name": "Pilot Travel Center #436",
+      "name": "Pilot Travel Center #436 — RV dump station",
+      "operator": "Pilot Flying J",
+      "source_type": "travel_center_operator",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Amarillo",
+      "address": {
+        "street": "715 S Lakeside Dr",
+        "city": "Amarillo",
+        "region": "TX",
+        "postal_code": "79118",
+        "country": "US",
+        "precision": "Operator property address (I-40, Exit 75); verify the dump-station entrance."
+      },
+      "last_checked": "2026-11-30",
+      "verification_scope": "Official operator lists the dump-station amenity for this location. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://pilotcompany.com/locations/us/tx/amarillo/715-s-lakeside-dr",
+      "operator_url": "https://pilotcompany.com/locations/us/tx/amarillo/715-s-lakeside-dr",
+      "sources": [
+        {
+          "url": "https://pilotcompany.com/locations/us/tx/amarillo/715-s-lakeside-dr",
+          "snapshot": "research/pfj-436-2026-11-30.txt",
+          "sha256": "e61262b67e8a0f7e4e4f8c5ef701a142f33c8f90a83b453c589436609dcd4fb1",
+          "capture_method": "Direct HTTPS request to the public operator location page on 2026-11-30; the page's own location record (address, status, amenities) frozen as text.",
+          "type": "travel_center_operator",
+          "supports": [
+            "dump_station",
+            "location"
+          ],
+          "evidence": "Location-specific amenities list: RV Dump Station. Store hours and general payment types are not assumed to apply to dumping."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "pfj-723",
+      "property_name": "Flying J Travel Center #723",
+      "name": "Flying J Travel Center #723 — RV dump station",
+      "operator": "Pilot Flying J",
+      "source_type": "travel_center_operator",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Amarillo",
+      "address": {
+        "street": "9601 E I-40",
+        "city": "Amarillo",
+        "region": "TX",
+        "postal_code": "79118",
+        "country": "US",
+        "precision": "Operator property address (I-40, Exit 76); verify the dump-station entrance."
+      },
+      "last_checked": "2026-11-30",
+      "verification_scope": "Official operator lists the dump-station amenity for this location. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://pilotcompany.com/locations/us/tx/amarillo/9601-e-i-40",
+      "operator_url": "https://pilotcompany.com/locations/us/tx/amarillo/9601-e-i-40",
+      "sources": [
+        {
+          "url": "https://pilotcompany.com/locations/us/tx/amarillo/9601-e-i-40",
+          "snapshot": "research/pfj-723-2026-11-30.txt",
+          "sha256": "ac7fdad260570f5fe113c37cc94cf15825cdbac3c0f1a4d207df4cc440c981bf",
+          "capture_method": "Direct HTTPS request to the public operator location page on 2026-11-30; the page's own location record (address, status, amenities) frozen as text.",
+          "type": "travel_center_operator",
+          "supports": [
+            "dump_station",
+            "location"
+          ],
+          "evidence": "Location-specific amenities list: RV Dump Station. Store hours and general payment types are not assumed to apply to dumping."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "pfj-467",
+      "property_name": "Pilot Travel Center #467",
+      "name": "Pilot Travel Center #467 — RV dump station",
+      "operator": "Pilot Flying J",
+      "source_type": "travel_center_operator",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "San Antonio",
+      "address": {
+        "street": "4105 S Loop 1604 E",
+        "city": "San Antonio",
+        "region": "TX",
+        "postal_code": "78264",
+        "country": "US",
+        "precision": "Operator property address (I-37, Exit 125); verify the dump-station entrance."
+      },
+      "last_checked": "2026-11-30",
+      "verification_scope": "Official operator lists the dump-station amenity for this location. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://pilotcompany.com/locations/us/tx/san-antonio/4105-s-loop-1604-e",
+      "operator_url": "https://pilotcompany.com/locations/us/tx/san-antonio/4105-s-loop-1604-e",
+      "sources": [
+        {
+          "url": "https://pilotcompany.com/locations/us/tx/san-antonio/4105-s-loop-1604-e",
+          "snapshot": "research/pfj-467-2026-11-30.txt",
+          "sha256": "8a3d88fb792a99af667efeff1845adecd01ceea419869680cedd58a1ce2bb94d",
+          "capture_method": "Direct HTTPS request to the public operator location page on 2026-11-30; the page's own location record (address, status, amenities) frozen as text.",
+          "type": "travel_center_operator",
+          "supports": [
+            "dump_station",
+            "location"
+          ],
+          "evidence": "Location-specific amenities list: RV Dump Station. Store hours and general payment types are not assumed to apply to dumping."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "pfj-725",
+      "property_name": "Pilot Travel Center #725",
+      "name": "Pilot Travel Center #725 — RV dump station",
+      "operator": "Pilot Flying J",
+      "source_type": "travel_center_operator",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Baytown",
+      "address": {
+        "street": "1876 East Fwy",
+        "city": "Baytown",
+        "region": "TX",
+        "postal_code": "77521",
+        "country": "US",
+        "precision": "Operator property address (I-10, Exit 789); verify the dump-station entrance."
+      },
+      "last_checked": "2026-11-30",
+      "verification_scope": "Official operator lists the dump-station amenity for this location. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://pilotcompany.com/locations/us/tx/baytown/1876-east-fwy",
+      "operator_url": "https://pilotcompany.com/locations/us/tx/baytown/1876-east-fwy",
+      "sources": [
+        {
+          "url": "https://pilotcompany.com/locations/us/tx/baytown/1876-east-fwy",
+          "snapshot": "research/pfj-725-2026-11-30.txt",
+          "sha256": "2552f15e3b396db0bc1021de213a466c07c30d91bc3b7d1fe30880bba1f65f6f",
+          "capture_method": "Direct HTTPS request to the public operator location page on 2026-11-30; the page's own location record (address, status, amenities) frozen as text.",
+          "type": "travel_center_operator",
+          "supports": [
+            "dump_station",
+            "location"
+          ],
+          "evidence": "Location-specific amenities list: RV Dump Station. Store hours and general payment types are not assumed to apply to dumping."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "pfj-734",
+      "property_name": "Flying J Travel Center #734",
+      "name": "Flying J Travel Center #734 — RV dump station",
+      "operator": "Pilot Flying J",
+      "source_type": "travel_center_operator",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "New Caney",
+      "address": {
+        "street": "23412 TX-242",
+        "city": "New Caney",
+        "region": "TX",
+        "postal_code": "77357",
+        "country": "US",
+        "precision": "Operator property address (I-69/US-59, Exit 161); verify the dump-station entrance."
+      },
+      "last_checked": "2026-11-30",
+      "verification_scope": "Official operator lists the dump-station amenity for this location. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://pilotcompany.com/locations/us/tx/new-caney/23412-tx-242",
+      "operator_url": "https://pilotcompany.com/locations/us/tx/new-caney/23412-tx-242",
+      "sources": [
+        {
+          "url": "https://pilotcompany.com/locations/us/tx/new-caney/23412-tx-242",
+          "snapshot": "research/pfj-734-2026-11-30.txt",
+          "sha256": "ddade0fa8ac36d7c858f0e4831dbfd97090e849be3c40d369e374c159551dc16",
+          "capture_method": "Direct HTTPS request to the public operator location page on 2026-11-30; the page's own location record (address, status, amenities) frozen as text.",
+          "type": "travel_center_operator",
+          "supports": [
+            "dump_station",
+            "location"
+          ],
+          "evidence": "Location-specific amenities list: RV Dump Station. Store hours and general payment types are not assumed to apply to dumping."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "pfj-740",
+      "property_name": "Flying J Travel Center #740",
+      "name": "Flying J Travel Center #740 — RV dump station",
+      "operator": "Pilot Flying J",
+      "source_type": "travel_center_operator",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Brookshire",
+      "address": {
+        "street": "204 Waller Ave",
+        "city": "Brookshire",
+        "region": "TX",
+        "postal_code": "77423",
+        "country": "US",
+        "precision": "Operator property address (I-10, Exit 732); verify the dump-station entrance."
+      },
+      "last_checked": "2026-11-30",
+      "verification_scope": "Official operator lists the dump-station amenity for this location. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://pilotcompany.com/locations/us/tx/brookshire/204-waller-ave",
+      "operator_url": "https://pilotcompany.com/locations/us/tx/brookshire/204-waller-ave",
+      "sources": [
+        {
+          "url": "https://pilotcompany.com/locations/us/tx/brookshire/204-waller-ave",
+          "snapshot": "research/pfj-740-2026-11-30.txt",
+          "sha256": "611dd877fe10c5a17ada7e62a1f16c06102748b05be65f41dab41c0a1b2c48b9",
+          "capture_method": "Direct HTTPS request to the public operator location page on 2026-11-30; the page's own location record (address, status, amenities) frozen as text.",
+          "type": "travel_center_operator",
+          "supports": [
+            "dump_station",
+            "location"
+          ],
+          "evidence": "Location-specific amenities list: RV Dump Station. Store hours and general payment types are not assumed to apply to dumping."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
     }
   ]
 }
