@@ -1,0 +1,431 @@
+[
+  {
+    "id": "pfj-431",
+    "property_name": "Pilot Travel Center #431",
+    "name": "Pilot Travel Center #431 — RV dump station",
+    "operator": "Pilot Flying J",
+    "source_type": "travel_center_operator",
+    "state": "Texas",
+    "state_code": "TX",
+    "city": "Orange",
+    "address": {
+      "street": "2205 TX-62",
+      "city": "Orange",
+      "region": "TX",
+      "postal_code": "77630",
+      "country": "US",
+      "precision": "Operator property address (I-10, Exit 873); verify the dump-station entrance."
+    },
+    "last_checked": "2026-12-01",
+    "verification_scope": "Official operator lists the dump-station amenity for this location. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+    "park_status": "Operating status not confirmed; check operator",
+    "alerts": [],
+    "source_url": "https://pilotcompany.com/locations/us/tx/orange/2205-tx-62",
+    "operator_url": "https://pilotcompany.com/locations/us/tx/orange/2205-tx-62",
+    "sources": [
+      {
+        "url": "https://pilotcompany.com/locations/us/tx/orange/2205-tx-62",
+        "snapshot": "research/pfj-431-2026-12-01.txt",
+        "sha256": "f19f47c8a4490d9e5052fa910d06b3eb2dc328d222cf6017c10dce9f94ab70e0",
+        "capture_method": "Direct HTTPS request to the public operator location page on 2026-12-01; the page's own location record (address, status, amenities) frozen as text.",
+        "type": "travel_center_operator",
+        "supports": [
+          "dump_station",
+          "location"
+        ],
+        "evidence": "Location-specific amenities list: RV Dump Station. Store hours and general payment types are not assumed to apply to dumping."
+      }
+    ],
+    "question_overrides": {}
+  },
+  {
+    "id": "pfj-735",
+    "property_name": "Flying J Travel Center #735",
+    "name": "Flying J Travel Center #735 — RV dump station",
+    "operator": "Pilot Flying J",
+    "source_type": "travel_center_operator",
+    "state": "Texas",
+    "state_code": "TX",
+    "city": "Orange",
+    "address": {
+      "street": "7112 I-10 W",
+      "city": "Orange",
+      "region": "TX",
+      "postal_code": "77632",
+      "country": "US",
+      "precision": "Operator property address (I-10, Exit 873); verify the dump-station entrance."
+    },
+    "last_checked": "2026-12-01",
+    "verification_scope": "Official operator lists the dump-station amenity for this location. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+    "park_status": "Operating status not confirmed; check operator",
+    "alerts": [],
+    "source_url": "https://pilotcompany.com/locations/us/tx/orange/7112-i-10-w",
+    "operator_url": "https://pilotcompany.com/locations/us/tx/orange/7112-i-10-w",
+    "sources": [
+      {
+        "url": "https://pilotcompany.com/locations/us/tx/orange/7112-i-10-w",
+        "snapshot": "research/pfj-735-2026-12-01.txt",
+        "sha256": "6d69aa0b8bb2936860271742cfa4ae54ec9361885e7bd45681a4bed4c93a4f31",
+        "capture_method": "Direct HTTPS request to the public operator location page on 2026-12-01; the page's own location record (address, status, amenities) frozen as text.",
+        "type": "travel_center_operator",
+        "supports": [
+          "dump_station",
+          "location"
+        ],
+        "evidence": "Location-specific amenities list: RV Dump Station. Store hours and general payment types are not assumed to apply to dumping."
+      }
+    ],
+    "question_overrides": {}
+  },
+  {
+    "id": "pfj-580",
+    "property_name": "Flying J Travel Center #580",
+    "name": "Flying J Travel Center #580 — RV dump station",
+    "operator": "Pilot Flying J",
+    "source_type": "travel_center_operator",
+    "state": "Texas",
+    "state_code": "TX",
+    "city": "Odessa",
+    "address": {
+      "street": "5900 E I-20",
+      "city": "Odessa",
+      "region": "TX",
+      "postal_code": "79766",
+      "country": "US",
+      "precision": "Operator property address (I-20, Exit 121); verify the dump-station entrance."
+    },
+    "last_checked": "2026-12-01",
+    "verification_scope": "Official operator lists the dump-station amenity for this location. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+    "park_status": "Operating status not confirmed; check operator",
+    "alerts": [],
+    "source_url": "https://pilotcompany.com/locations/us/tx/odessa/5900-e-i-20",
+    "operator_url": "https://pilotcompany.com/locations/us/tx/odessa/5900-e-i-20",
+    "sources": [
+      {
+        "url": "https://pilotcompany.com/locations/us/tx/odessa/5900-e-i-20",
+        "snapshot": "research/pfj-580-2026-12-01.txt",
+        "sha256": "b97721762b8a975e308bf94aeada88c21d61142e42802a7c6827483da3eb95a2",
+        "capture_method": "Direct HTTPS request to the public operator location page on 2026-12-01; the page's own location record (address, status, amenities) frozen as text.",
+        "type": "travel_center_operator",
+        "supports": [
+          "dump_station",
+          "location"
+        ],
+        "evidence": "Location-specific amenities list: RV Dump Station. Store hours and general payment types are not assumed to apply to dumping."
+      }
+    ],
+    "question_overrides": {}
+  },
+  {
+    "id": "pfj-727",
+    "property_name": "Flying J Travel Center #727",
+    "name": "Flying J Travel Center #727 — RV dump station",
+    "operator": "Pilot Flying J",
+    "source_type": "travel_center_operator",
+    "state": "Texas",
+    "state_code": "TX",
+    "city": "Edinburg",
+    "address": {
+      "street": "1305 E Monte Cristo Rd",
+      "city": "Edinburg",
+      "region": "TX",
+      "postal_code": "78542",
+      "country": "US",
+      "precision": "Operator property address (I-69C, Exit 9); verify the dump-station entrance."
+    },
+    "last_checked": "2026-12-01",
+    "verification_scope": "Official operator lists the dump-station amenity for this location. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+    "park_status": "Operating status not confirmed; check operator",
+    "alerts": [],
+    "source_url": "https://pilotcompany.com/locations/us/tx/edinburg/1305-e-monte-cristo-rd",
+    "operator_url": "https://pilotcompany.com/locations/us/tx/edinburg/1305-e-monte-cristo-rd",
+    "sources": [
+      {
+        "url": "https://pilotcompany.com/locations/us/tx/edinburg/1305-e-monte-cristo-rd",
+        "snapshot": "research/pfj-727-2026-12-01.txt",
+        "sha256": "1229e456b5d0e604ef1dd3bce3fac1679243e92aac330e7aa4b0bb545749bece",
+        "capture_method": "Direct HTTPS request to the public operator location page on 2026-12-01; the page's own location record (address, status, amenities) frozen as text.",
+        "type": "travel_center_operator",
+        "supports": [
+          "dump_station",
+          "location"
+        ],
+        "evidence": "Location-specific amenities list: RV Dump Station. Store hours and general payment types are not assumed to apply to dumping."
+      }
+    ],
+    "question_overrides": {}
+  },
+  {
+    "id": "pfj-733",
+    "property_name": "Flying J Travel Center #733",
+    "name": "Flying J Travel Center #733 — RV dump station",
+    "operator": "Pilot Flying J",
+    "source_type": "travel_center_operator",
+    "state": "Texas",
+    "state_code": "TX",
+    "city": "Lubbock",
+    "address": {
+      "street": "602 4th St",
+      "city": "Lubbock",
+      "region": "TX",
+      "postal_code": "79401",
+      "country": "US",
+      "precision": "Operator property address (I-27, Exit 4); verify the dump-station entrance."
+    },
+    "last_checked": "2026-12-01",
+    "verification_scope": "Official operator lists the dump-station amenity for this location. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+    "park_status": "Operating status not confirmed; check operator",
+    "alerts": [],
+    "source_url": "https://pilotcompany.com/locations/us/tx/lubbock/602-4th-st",
+    "operator_url": "https://pilotcompany.com/locations/us/tx/lubbock/602-4th-st",
+    "sources": [
+      {
+        "url": "https://pilotcompany.com/locations/us/tx/lubbock/602-4th-st",
+        "snapshot": "research/pfj-733-2026-12-01.txt",
+        "sha256": "de4df26000eab1c333675bb215857902539a170569a23a092ebba5b5be3e4452",
+        "capture_method": "Direct HTTPS request to the public operator location page on 2026-12-01; the page's own location record (address, status, amenities) frozen as text.",
+        "type": "travel_center_operator",
+        "supports": [
+          "dump_station",
+          "location"
+        ],
+        "evidence": "Location-specific amenities list: RV Dump Station. Store hours and general payment types are not assumed to apply to dumping."
+      }
+    ],
+    "question_overrides": {}
+  },
+  {
+    "id": "pfj-736",
+    "property_name": "Flying J Travel Center #736",
+    "name": "Flying J Travel Center #736 — RV dump station",
+    "operator": "Pilot Flying J",
+    "source_type": "travel_center_operator",
+    "state": "Texas",
+    "state_code": "TX",
+    "city": "Pecos",
+    "address": {
+      "street": "100 E Pinehurst St",
+      "city": "Pecos",
+      "region": "TX",
+      "postal_code": "79772",
+      "country": "US",
+      "precision": "Operator property address (I-20, Exit 42); verify the dump-station entrance."
+    },
+    "last_checked": "2026-12-01",
+    "verification_scope": "Official operator lists the dump-station amenity for this location. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+    "park_status": "Operating status not confirmed; check operator",
+    "alerts": [],
+    "source_url": "https://pilotcompany.com/locations/us/tx/pecos/100-e-pinehurst-st",
+    "operator_url": "https://pilotcompany.com/locations/us/tx/pecos/100-e-pinehurst-st",
+    "sources": [
+      {
+        "url": "https://pilotcompany.com/locations/us/tx/pecos/100-e-pinehurst-st",
+        "snapshot": "research/pfj-736-2026-12-01.txt",
+        "sha256": "f96ea7e70cbe77b339ff876da076d431a178ac3bcb91d5ee044dccee07044991",
+        "capture_method": "Direct HTTPS request to the public operator location page on 2026-12-01; the page's own location record (address, status, amenities) frozen as text.",
+        "type": "travel_center_operator",
+        "supports": [
+          "dump_station",
+          "location"
+        ],
+        "evidence": "Location-specific amenities list: RV Dump Station. Store hours and general payment types are not assumed to apply to dumping."
+      }
+    ],
+    "question_overrides": {}
+  },
+  {
+    "id": "pfj-738",
+    "property_name": "Flying J Travel Center #738",
+    "name": "Flying J Travel Center #738 — RV dump station",
+    "operator": "Pilot Flying J",
+    "source_type": "travel_center_operator",
+    "state": "Texas",
+    "state_code": "TX",
+    "city": "Abilene",
+    "address": {
+      "street": "I-20 Exit 277 101 N Fm 707",
+      "city": "Abilene",
+      "region": "TX",
+      "postal_code": "79563",
+      "country": "US",
+      "precision": "Operator property address (I-20 & FM 707 Exit 277); verify the dump-station entrance."
+    },
+    "last_checked": "2026-12-01",
+    "verification_scope": "Official operator lists the dump-station amenity for this location. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+    "park_status": "Operating status not confirmed; check operator",
+    "alerts": [],
+    "source_url": "https://pilotcompany.com/locations/us/tx/abilene/i-20-exit-277-101-n-fm-707",
+    "operator_url": "https://pilotcompany.com/locations/us/tx/abilene/i-20-exit-277-101-n-fm-707",
+    "sources": [
+      {
+        "url": "https://pilotcompany.com/locations/us/tx/abilene/i-20-exit-277-101-n-fm-707",
+        "snapshot": "research/pfj-738-2026-12-01.txt",
+        "sha256": "b7b939673100a099feb7e99cdd1de0adcbd9fef953d056108ac41b97111a6d5e",
+        "capture_method": "Direct HTTPS request to the public operator location page on 2026-12-01; the page's own location record (address, status, amenities) frozen as text.",
+        "type": "travel_center_operator",
+        "supports": [
+          "dump_station",
+          "location"
+        ],
+        "evidence": "Location-specific amenities list: RV Dump Station. Store hours and general payment types are not assumed to apply to dumping."
+      }
+    ],
+    "question_overrides": {}
+  },
+  {
+    "id": "pfj-741",
+    "property_name": "Flying J Travel Center #741",
+    "name": "Flying J Travel Center #741 — RV dump station",
+    "operator": "Pilot Flying J",
+    "source_type": "travel_center_operator",
+    "state": "Texas",
+    "state_code": "TX",
+    "city": "Wichita Falls",
+    "address": {
+      "street": "2311 Old Jacksboro Hwy",
+      "city": "Wichita Falls",
+      "region": "TX",
+      "postal_code": "76301",
+      "country": "US",
+      "precision": "Operator property address (US-287 & Old Jacksboro Hwy); verify the dump-station entrance."
+    },
+    "last_checked": "2026-12-01",
+    "verification_scope": "Official operator lists the dump-station amenity for this location. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+    "park_status": "Operating status not confirmed; check operator",
+    "alerts": [],
+    "source_url": "https://pilotcompany.com/locations/us/tx/wichita-falls/2311-old-jacksboro-hwy",
+    "operator_url": "https://pilotcompany.com/locations/us/tx/wichita-falls/2311-old-jacksboro-hwy",
+    "sources": [
+      {
+        "url": "https://pilotcompany.com/locations/us/tx/wichita-falls/2311-old-jacksboro-hwy",
+        "snapshot": "research/pfj-741-2026-12-01.txt",
+        "sha256": "8dfc3bddc302be441c8f6955f06e5b16542183e5e09444ea3edf45d9023ab5b5",
+        "capture_method": "Direct HTTPS request to the public operator location page on 2026-12-01; the page's own location record (address, status, amenities) frozen as text.",
+        "type": "travel_center_operator",
+        "supports": [
+          "dump_station",
+          "location"
+        ],
+        "evidence": "Location-specific amenities list: RV Dump Station. Store hours and general payment types are not assumed to apply to dumping."
+      }
+    ],
+    "question_overrides": {}
+  },
+  {
+    "id": "pfj-1027",
+    "property_name": "Pilot Travel Center #1027",
+    "name": "Pilot Travel Center #1027 — RV dump station",
+    "operator": "Pilot Flying J",
+    "source_type": "travel_center_operator",
+    "state": "Texas",
+    "state_code": "TX",
+    "city": "Vega",
+    "address": {
+      "street": "6555 US-385",
+      "city": "Vega",
+      "region": "TX",
+      "postal_code": "79092",
+      "country": "US",
+      "precision": "Operator property address (I-40/US-385, Exit 36); verify the dump-station entrance."
+    },
+    "last_checked": "2026-12-01",
+    "verification_scope": "Official operator lists the dump-station amenity for this location. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+    "park_status": "Operating status not confirmed; check operator",
+    "alerts": [],
+    "source_url": "https://pilotcompany.com/locations/us/tx/vega/6555-us-385",
+    "operator_url": "https://pilotcompany.com/locations/us/tx/vega/6555-us-385",
+    "sources": [
+      {
+        "url": "https://pilotcompany.com/locations/us/tx/vega/6555-us-385",
+        "snapshot": "research/pfj-1027-2026-12-01.txt",
+        "sha256": "d69bc86993b0a3e43ce2f193c088972869f2d9dab7ad91917c8664daec4b27da",
+        "capture_method": "Direct HTTPS request to the public operator location page on 2026-12-01; the page's own location record (address, status, amenities) frozen as text.",
+        "type": "travel_center_operator",
+        "supports": [
+          "dump_station",
+          "location"
+        ],
+        "evidence": "Location-specific amenities list: RV Dump Station. Store hours and general payment types are not assumed to apply to dumping."
+      }
+    ],
+    "question_overrides": {}
+  },
+  {
+    "id": "pfj-1059",
+    "property_name": "Pilot Travel Center #1059",
+    "name": "Pilot Travel Center #1059 — RV dump station",
+    "operator": "Pilot Flying J",
+    "source_type": "travel_center_operator",
+    "state": "Texas",
+    "state_code": "TX",
+    "city": "Schulenburg",
+    "address": {
+      "street": "709 N US-77",
+      "city": "Schulenburg",
+      "region": "TX",
+      "postal_code": "78956",
+      "country": "US",
+      "precision": "Operator property address (I-10, Exit 674); verify the dump-station entrance."
+    },
+    "last_checked": "2026-12-01",
+    "verification_scope": "Official operator lists the dump-station amenity for this location. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+    "park_status": "Operating status not confirmed; check operator",
+    "alerts": [],
+    "source_url": "https://pilotcompany.com/locations/us/tx/schulenburg/709-n-us-77",
+    "operator_url": "https://pilotcompany.com/locations/us/tx/schulenburg/709-n-us-77",
+    "sources": [
+      {
+        "url": "https://pilotcompany.com/locations/us/tx/schulenburg/709-n-us-77",
+        "snapshot": "research/pfj-1059-2026-12-01.txt",
+        "sha256": "41604c30cd4c14fea748df83faf57ff6e0db1796059facef36aa6ae8c62ccd89",
+        "capture_method": "Direct HTTPS request to the public operator location page on 2026-12-01; the page's own location record (address, status, amenities) frozen as text.",
+        "type": "travel_center_operator",
+        "supports": [
+          "dump_station",
+          "location"
+        ],
+        "evidence": "Location-specific amenities list: RV Dump Station. Store hours and general payment types are not assumed to apply to dumping."
+      }
+    ],
+    "question_overrides": {}
+  },
+  {
+    "id": "pfj-1206",
+    "property_name": "Flying J Travel Center #1206",
+    "name": "Flying J Travel Center #1206 — RV dump station",
+    "operator": "Pilot Flying J",
+    "source_type": "travel_center_operator",
+    "state": "Texas",
+    "state_code": "TX",
+    "city": "Kermit",
+    "address": {
+      "street": "700 TX-302",
+      "city": "Kermit",
+      "region": "TX",
+      "postal_code": "79745",
+      "country": "US",
+      "precision": "Operator property address (TX-302 & FM 313); verify the dump-station entrance."
+    },
+    "last_checked": "2026-12-01",
+    "verification_scope": "Official operator lists the dump-station amenity for this location. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+    "park_status": "Operating status not confirmed; check operator",
+    "alerts": [],
+    "source_url": "https://pilotcompany.com/locations/us/tx/kermit/700-tx-302",
+    "operator_url": "https://pilotcompany.com/locations/us/tx/kermit/700-tx-302",
+    "sources": [
+      {
+        "url": "https://pilotcompany.com/locations/us/tx/kermit/700-tx-302",
+        "snapshot": "research/pfj-1206-2026-12-01.txt",
+        "sha256": "1ea4af6b561886848759d24ed12b120c70fe626a262101d6b0489304d04df507",
+        "capture_method": "Direct HTTPS request to the public operator location page on 2026-12-01; the page's own location record (address, status, amenities) frozen as text.",
+        "type": "travel_center_operator",
+        "supports": [
+          "dump_station",
+          "location"
+        ],
+        "evidence": "Location-specific amenities list: RV Dump Station. Store hours and general payment types are not assumed to apply to dumping."
+      }
+    ],
+    "question_overrides": {}
+  }
+]
