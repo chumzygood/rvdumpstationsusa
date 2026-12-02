@@ -18769,6 +18769,236 @@
           "source_url": null
         }
       }
+    },
+    {
+      "id": "travis-arkansas-bend",
+      "property_name": "Arkansas Bend Park (Travis County Parks)",
+      "name": "Arkansas Bend Park (Travis County Parks) — RV dump station",
+      "operator": "Travis County Parks",
+      "source_type": "local_government",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Lago Vista",
+      "address": {
+        "street": "16900 Cherry Lane",
+        "city": "Lago Vista",
+        "region": "TX",
+        "postal_code": "78645",
+        "country": "US",
+        "precision": "Park address published by Travis County Parks; verify the dump-station location inside the park."
+      },
+      "last_checked": "2026-12-02",
+      "verification_scope": "Official county park page lists the dump-station amenity. Not an on-site inspection or confirmation that it is open today. One record per park, not per lane or physical outlet.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://parks.traviscountytx.gov/parks/arkansas-bend",
+      "operator_url": "https://parks.traviscountytx.gov/parks/arkansas-bend",
+      "sources": [
+        {
+          "url": "https://parks.traviscountytx.gov/parks/arkansas-bend",
+          "snapshot": "research/travis-arkansas-bend-2026-12-02.txt",
+          "sha256": "c38091ecaad0e2ada1d0c9ede225242f52382a2c4eb03ba3e51b6ed750d49cba",
+          "capture_method": "Direct HTTPS request to the public official page on 2026-12-02; visible text frozen.",
+          "type": "local_government",
+          "supports": [
+            "dump_station",
+            "location"
+          ],
+          "evidence": "Park “Activities and Amenities” list includes “RV dump stations”. Park day-use and camping hours are not assumed to be dump-station hours."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "travis-pace-bend",
+      "property_name": "Pace Bend Park (Travis County Parks)",
+      "name": "Pace Bend Park (Travis County Parks) — RV dump station",
+      "operator": "Travis County Parks",
+      "source_type": "local_government",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Spicewood",
+      "address": {
+        "street": "2805 Pace Bend Road North",
+        "city": "Spicewood",
+        "region": "TX",
+        "postal_code": "78669",
+        "country": "US",
+        "precision": "Park address published by Travis County Parks; verify the dump-station location inside the park."
+      },
+      "last_checked": "2026-12-02",
+      "verification_scope": "Official county park page lists the dump-station amenity. Not an on-site inspection or confirmation that it is open today. One record per park, not per lane or physical outlet.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [
+        {
+          "text": "Travis County Parks: primitive camping is limited while most West cove campsites are closed for construction (park page, checked 2026-12-02).",
+          "url": "https://parks.traviscountytx.gov/parks/pace-bend"
+        }
+      ],
+      "source_url": "https://parks.traviscountytx.gov/parks/pace-bend",
+      "operator_url": "https://parks.traviscountytx.gov/parks/pace-bend",
+      "sources": [
+        {
+          "url": "https://parks.traviscountytx.gov/parks/pace-bend",
+          "snapshot": "research/travis-pace-bend-2026-12-02.txt",
+          "sha256": "ee5a54cbec525721f7b2d25358c57a8f8479d6655fa94d35a4accfd34575152f",
+          "capture_method": "Direct HTTPS request to the public official page on 2026-12-02; visible text frozen.",
+          "type": "local_government",
+          "supports": [
+            "dump_station",
+            "location"
+          ],
+          "evidence": "Park “Activities and Amenities” list includes “RV dump station”. Park day-use and camping hours are not assumed to be dump-station hours."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "greenville-wwtp",
+      "property_name": "City of Greenville Wastewater Treatment Plant",
+      "name": "City of Greenville Wastewater Treatment Plant — RV dump station",
+      "operator": "City of Greenville",
+      "source_type": "local_government",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Greenville",
+      "address": {
+        "street": null,
+        "city": "Greenville",
+        "region": "TX",
+        "postal_code": "75403",
+        "country": "US",
+        "precision": "The City page publishes no street address for the plant (only Greenville, TX 75403); call (903) 457-3100 for directions."
+      },
+      "last_checked": "2026-12-02",
+      "verification_scope": "Official City of Greenville page states the public RV dump station. Not an on-site inspection or confirmation that it is open today.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://greenvilletx.gov/77/Wastewater-Treatment-Plant",
+      "operator_url": "https://greenvilletx.gov/77/Wastewater-Treatment-Plant",
+      "sources": [
+        {
+          "url": "https://greenvilletx.gov/77/Wastewater-Treatment-Plant",
+          "snapshot": "research/greenville-wwtp-2026-12-02.txt",
+          "sha256": "c8835f574b38af2e94e6e543c02cf92bdbd73f9dc6155541c98485065175bf1e",
+          "capture_method": "Direct HTTPS request to the public official page on 2026-12-02; visible text frozen.",
+          "type": "local_government",
+          "supports": [
+            "dump_station",
+            "location"
+          ],
+          "evidence": "“Free RV dump station available to the public, weekdays from 8:00 AM to 4:00 PM” (City of Greenville Wastewater Treatment Plant page, Additional Services)."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "documented",
+          "answer": "Free (City of Greenville: “Free RV dump station available to the public”).",
+          "source_url": "https://greenvilletx.gov/77/Wastewater-Treatment-Plant"
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "documented",
+          "answer": "Yes — the City says the free RV dump station is available to the public.",
+          "source_url": "https://greenvilletx.gov/77/Wastewater-Treatment-Plant"
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "documented",
+          "answer": "Weekdays 8:00 AM to 4:00 PM (City of Greenville Wastewater Treatment Plant page).",
+          "source_url": "https://greenvilletx.gov/77/Wastewater-Treatment-Plant"
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
     }
   ]
 }
