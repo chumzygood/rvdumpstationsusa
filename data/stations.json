@@ -18999,6 +18999,169 @@
           "source_url": null
         }
       }
+    },
+    {
+      "id": "nueces-ib-magee-beach-park",
+      "property_name": "I.B. Magee Beach Park (Nueces County)",
+      "name": "I.B. Magee Beach Park (Nueces County) — RV dump station",
+      "operator": "Nueces County Coastal Parks",
+      "source_type": "local_government",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Port Aransas",
+      "address": {
+        "street": "321 North on the Beach",
+        "city": "Port Aransas",
+        "region": "TX",
+        "postal_code": "78373",
+        "country": "US",
+        "precision": "Park address published in the Nueces County facility directory; verify the dump-station location inside the park."
+      },
+      "last_checked": "2026-12-03",
+      "verification_scope": "Official Nueces County page lists the RV dump station. Not an on-site inspection or confirmation that it is open today.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://www.nuecesco.com/Home/Components/FacilityDirectory/FacilityDirectory/284/",
+      "operator_url": "https://www.nuecesco.com/Home/Components/FacilityDirectory/FacilityDirectory/284/",
+      "sources": [
+        {
+          "url": "https://www.nuecesco.com/Home/Components/FacilityDirectory/FacilityDirectory/284/",
+          "snapshot": "research/nueces-ib-magee-2026-12-03.txt",
+          "sha256": "2b21e4b15a5b2e8cb310732ac3b0b157878dfe81051803b5b3b8d5e4483ab1c0",
+          "capture_method": "Web fetch of the public official page on 2026-12-03 (direct HTTPS request returned 403); visible text frozen.",
+          "type": "local_government",
+          "supports": [
+            "dump_station",
+            "location",
+            "non_guest_access"
+          ],
+          "evidence": "Nueces County facility directory, Amenities: “RV Dump Station - Dump and City water tank fill is included to campers and non-registered guests.”"
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "documented",
+          "answer": "Yes — Nueces County says dump and City water tank fill are available to campers and non-registered guests.",
+          "source_url": "https://www.nuecesco.com/Home/Components/FacilityDirectory/FacilityDirectory/284/"
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "nueces-padre-balli-park",
+      "property_name": "Padre Balli Park (Nueces County)",
+      "name": "Padre Balli Park (Nueces County) — RV dump station",
+      "operator": "Nueces County Coastal Parks",
+      "source_type": "local_government",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Corpus Christi",
+      "address": {
+        "street": "15829 Park Rd 22",
+        "city": "Corpus Christi",
+        "region": "TX",
+        "postal_code": "78418",
+        "country": "US",
+        "precision": "Park address published in the Nueces County facility directory; verify the dump-station location inside the park."
+      },
+      "last_checked": "2026-12-03",
+      "verification_scope": "Official Nueces County coastal-parks rates page lists dump and water fill for non-registered campers. Not an on-site inspection or confirmation that it is open today.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://www.nuecesbeachparks.com/padre-balli-park",
+      "operator_url": "https://www.nuecesbeachparks.com/padre-balli-park",
+      "sources": [
+        {
+          "url": "https://www.nuecesbeachparks.com/padre-balli-park",
+          "snapshot": "research/nueces-padre-balli-rates-2026-12-03.txt",
+          "sha256": "652ad222fe04495c68e9b5266c1af4a6feb5b600e1a0bf78054624e383d1a2b3",
+          "capture_method": "Web fetch of the public official page on 2026-12-03 (direct HTTPS request returned 403); visible text frozen.",
+          "type": "local_government",
+          "supports": [
+            "dump_station",
+            "fee",
+            "non_guest_access"
+          ],
+          "evidence": "Nueces County coastal parks Padre Balli Park RATES: “Dump and Water Fill (non-registered campers) $10”; the 30 AMP Water and Electric Campsite “includes: 30 AMP electricity water dump shower facility”."
+        },
+        {
+          "url": "https://www.nuecesco.com/Home/Components/FacilityDirectory/FacilityDirectory/114/",
+          "snapshot": "research/nueces-padre-balli-directory-2026-12-03.txt",
+          "sha256": "90cd35a70a1c1e009938003774ddd0991e565f79e2bd88c7595365ca778441bf",
+          "capture_method": "Web fetch of the public official page on 2026-12-03 (direct HTTPS request returned 403); visible text frozen.",
+          "type": "local_government",
+          "supports": [
+            "location"
+          ],
+          "evidence": "Nueces County facility directory: “Address: 15829 Park Rd 22 Corpus Christi, TX 78418” (location for the park whose rates page lists the dump)."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "documented",
+          "answer": "$10 for dump and water fill for non-registered campers; included with the 30-amp water and electric campsite (Nueces County rates).",
+          "source_url": "https://www.nuecesbeachparks.com/padre-balli-park"
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "documented",
+          "answer": "Yes — Nueces County lists “Dump and Water Fill (non-registered campers) $10”.",
+          "source_url": "https://www.nuecesbeachparks.com/padre-balli-park"
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
     }
   ]
 }
