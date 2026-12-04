@@ -1,0 +1,87 @@
+[
+  {
+    "id": "lcra-lake-bastrop-south-shore",
+    "property_name": "Lake Bastrop South Shore Park (LCRA)",
+    "name": "Lake Bastrop South Shore Park (LCRA) — RV dump station",
+    "operator": "Lower Colorado River Authority (LCRA Parks)",
+    "source_type": "local_government",
+    "state": "Texas",
+    "state_code": "TX",
+    "city": "Bastrop",
+    "address": {
+      "street": "375 South Shore Rd.",
+      "city": "Bastrop",
+      "region": "TX",
+      "postal_code": "78602",
+      "country": "US",
+      "precision": "Park address published on the LCRA Parks page; verify the dump-station location inside the park."
+    },
+    "last_checked": "2026-12-04",
+    "verification_scope": "Official LCRA Parks page lists an RV dump station on site. Not an on-site inspection or confirmation that it is open today.",
+    "park_status": "Operating status not confirmed; check operator",
+    "alerts": [],
+    "source_url": "https://lcraparks.com/parks/lake-bastrop-south-shore-park",
+    "operator_url": "https://lcraparks.com/parks/lake-bastrop-south-shore-park",
+    "sources": [
+      {
+        "url": "https://lcraparks.com/parks/lake-bastrop-south-shore-park",
+        "snapshot": "research/lcra-lake-bastrop-south-shore-2026-12-04.txt",
+        "sha256": "eb3128e3a1232c2f01d2b803f5f75418a6b5d73a6dcc7b71e6fb49a4696ed31e",
+        "capture_method": "Direct HTTPS request to the public official page on 2026-12-04; visible text frozen.",
+        "type": "local_government",
+        "supports": [
+          "dump_station",
+          "location"
+        ],
+        "evidence": "LCRA Parks Lake Bastrop South Shore Park, “Available on-site” list includes “RV Dump Station”. Park entrance fees (adults $5) and park hours (“Park open daily (sunrise to sunset)”) are not assumed to be dump-station fees or hours."
+      }
+    ],
+    "question_overrides": {}
+  },
+  {
+    "id": "dripping-springs-ranch-park",
+    "property_name": "Dripping Springs Ranch Park (City of Dripping Springs)",
+    "name": "Dripping Springs Ranch Park (City of Dripping Springs) — RV dump station",
+    "operator": "City of Dripping Springs",
+    "source_type": "local_government",
+    "state": "Texas",
+    "state_code": "TX",
+    "city": "Dripping Springs",
+    "address": {
+      "street": "1042 Event Center Dr.",
+      "city": "Dripping Springs",
+      "region": "TX",
+      "postal_code": "78620",
+      "country": "US",
+      "precision": "Ranch park physical address published on the City page; verify the dump-station location on site."
+    },
+    "last_checked": "2026-12-04",
+    "verification_scope": "Official City of Dripping Springs page lists a dump station included with RV reservations. Not an on-site inspection or confirmation that it is open today.",
+    "park_status": "Operating status not confirmed; check operator",
+    "alerts": [],
+    "source_url": "https://www.drippingspringstx.gov/258/RV-Reservations",
+    "operator_url": "https://www.drippingspringstx.gov/258/RV-Reservations",
+    "sources": [
+      {
+        "url": "https://www.drippingspringstx.gov/258/RV-Reservations",
+        "snapshot": "research/dripping-springs-ranch-park-2026-12-04.txt",
+        "sha256": "411f129025e99a7cabfa167d207bce08fd9a136fa20ab6541534421faaf70f25",
+        "capture_method": "Direct HTTPS request to the public official page on 2026-12-04; visible text frozen.",
+        "type": "local_government",
+        "supports": [
+          "dump_station",
+          "location",
+          "fee"
+        ],
+        "evidence": "City of Dripping Springs, Dripping Springs Ranch Park RV Reservations: “RV Reservations $45 / Night Electric, Water, and Dump station included Reservations are mandatory”."
+      }
+    ],
+    "question_overrides": {
+      "fee": {
+        "status": "documented",
+        "answer": "Included with an RV reservation ($45 per night with electric and water; reservations mandatory). No separate dump-only price is published.",
+        "source_url": "https://www.drippingspringstx.gov/258/RV-Reservations"
+      }
+    }
+  }
+]

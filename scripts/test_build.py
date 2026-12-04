@@ -8,11 +8,11 @@ R=Path(__file__).resolve().parents[1];OUT=R/'docs';BASE_PATH='/rvdumpstationsusa
 D=json.loads((R/'data/stations.json').read_text());S=D['stations']
 assert len(S)>=50 and len({s['id'] for s in S})==len(S)
 parks={p['idname']:p for p in json.loads((R/'research/texas-official.json').read_text())}
-hosts={'tpwd.texas.gov','www.swf-wc.usace.army.mil','www.loves.com','www.ta-petro.com','pilotcompany.com','www.recreation.gov','www.nps.gov','parks.traviscountytx.gov','greenvilletx.gov','www.nuecesco.com','www.nuecesbeachparks.com'}
+hosts={'tpwd.texas.gov','www.swf-wc.usace.army.mil','www.loves.com','www.ta-petro.com','pilotcompany.com','www.recreation.gov','www.nps.gov','parks.traviscountytx.gov','greenvilletx.gov','www.nuecesco.com','www.nuecesbeachparks.com','lcraparks.com','www.drippingspringstx.gov'}
 for s in S:
- assert s['last_checked'] in ('2026-11-10','2026-11-11','2026-11-12','2026-11-13','2026-11-14','2026-11-15','2026-11-16','2026-11-17','2026-11-18','2026-11-20','2026-11-21','2026-11-22','2026-11-23','2026-11-24','2026-11-25','2026-11-26','2026-11-29','2026-11-30','2026-12-01','2026-12-02','2026-12-03')
+ assert s['last_checked'] in ('2026-11-10','2026-11-11','2026-11-12','2026-11-13','2026-11-14','2026-11-15','2026-11-16','2026-11-17','2026-11-18','2026-11-20','2026-11-21','2026-11-22','2026-11-23','2026-11-24','2026-11-25','2026-11-26','2026-11-29','2026-11-30','2026-12-01','2026-12-02','2026-12-03','2026-12-04')
  assert s['source_type'] in ['state_park_agency','federal_usace','federal_usfs','federal_nps','travel_center_operator','local_government']
- if s['source_type']=='local_government':assert all(urlparse(v['url']).hostname in ('parks.traviscountytx.gov','greenvilletx.gov','www.nuecesco.com','www.nuecesbeachparks.com') and v['type']=='local_government' and 'sha256' in v for v in s['sources'])
+ if s['source_type']=='local_government':assert all(urlparse(v['url']).hostname in ('parks.traviscountytx.gov','greenvilletx.gov','www.nuecesco.com','www.nuecesbeachparks.com','lcraparks.com','www.drippingspringstx.gov') and v['type']=='local_government' and 'sha256' in v for v in s['sources'])
  if s['source_type']=='state_park_agency':
   assert 'dump_station' in parks[s['id']]['amenities']
   assert s['address']['street']==parks[s['id']]['location']['address']
