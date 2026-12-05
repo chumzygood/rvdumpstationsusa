@@ -1,0 +1,80 @@
+[
+  {
+    "id": "gbra-coleto-creek-park",
+    "property_name": "Coleto Creek Park and Reservoir (GBRA)",
+    "name": "Coleto Creek Park and Reservoir (GBRA) — RV dump station",
+    "operator": "Guadalupe-Blanco River Authority (GBRA)",
+    "source_type": "local_government",
+    "state": "Texas",
+    "state_code": "TX",
+    "city": "Victoria",
+    "address": {
+      "street": "365 Coleto Park Road",
+      "city": "Victoria",
+      "region": "TX",
+      "postal_code": "77905",
+      "country": "US",
+      "precision": "Park physical address published on the GBRA page; verify the dump-station location inside the park."
+    },
+    "last_checked": "2026-12-05",
+    "verification_scope": "Official GBRA park page lists a dump station among camping amenities. Not an on-site inspection or confirmation that it is open today.",
+    "park_status": "Operating status not confirmed; check operator",
+    "alerts": [],
+    "source_url": "https://www.gbra.org/recreation/coleto-creek-park/",
+    "operator_url": "https://www.gbra.org/recreation/coleto-creek-park/",
+    "sources": [
+      {
+        "url": "https://www.gbra.org/recreation/coleto-creek-park/",
+        "snapshot": "research/gbra-coleto-creek-park-2026-12-05.txt",
+        "sha256": "4240e2bdf4c2613d441880a7b882558dc375d0f8e9f6ae0d6309ddf23d8b261f",
+        "capture_method": "Direct HTTPS request to the public official page on 2026-12-05; visible text frozen.",
+        "type": "local_government",
+        "supports": [
+          "dump_station",
+          "location"
+        ],
+        "evidence": "GBRA Coleto Creek Park page, Camping amenities: “Dump Station” (listed after the full-hookup campsites). Park office and gate hours (“Park Gates Locked from Midnight to 6:00 a.m.”) are not assumed to be dump-station hours; no dump fee or non-guest rule is published."
+      }
+    ],
+    "question_overrides": {}
+  },
+  {
+    "id": "borger-huber-park-rv-park",
+    "property_name": "City of Borger RV Park (Huber Park)",
+    "name": "City of Borger RV Park (Huber Park) — RV dump station",
+    "operator": "City of Borger Public Works",
+    "source_type": "local_government",
+    "state": "Texas",
+    "state_code": "TX",
+    "city": "Borger",
+    "address": {
+      "street": null,
+      "city": "Borger",
+      "region": "TX",
+      "postal_code": null,
+      "country": "US",
+      "precision": "The City page says only that the RV park is “located at South Main St within Huber Park” (no street number or ZIP); call Public Works at 806-273-0956 for directions."
+    },
+    "last_checked": "2026-12-05",
+    "verification_scope": "Official City of Borger page says the RV park has a dump station. Not an on-site inspection or confirmation that it is open today.",
+    "park_status": "Operating status not confirmed; check operator",
+    "alerts": [],
+    "source_url": "https://borgertx.gov/376/RV-Park",
+    "operator_url": "https://borgertx.gov/376/RV-Park",
+    "sources": [
+      {
+        "url": "https://borgertx.gov/376/RV-Park",
+        "snapshot": "research/borger-huber-park-rv-park-2026-12-05.txt",
+        "sha256": "fae26ec72b7ffc50c53558765c084e91b1dd43aa0337f82f26a588ea61645ee8",
+        "capture_method": "Direct HTTPS request to the public official page on 2026-12-05; visible text frozen.",
+        "type": "local_government",
+        "supports": [
+          "dump_station",
+          "location"
+        ],
+        "evidence": "City of Borger RV Park page: “The City of Borger Rv Park is an 8-space facility located at South Main St within Huber Park. Each space has water and electrical hookups. The spaces do not have sewer hook-ups, but the park does have a dump station.” Campground stays are free (72-hour limit), but no dump-only fee, hours or non-camper rule is published."
+      }
+    ],
+    "question_overrides": {}
+  }
+]
