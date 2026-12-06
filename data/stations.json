@@ -19463,6 +19463,233 @@
           "source_url": null
         }
       }
+    },
+    {
+      "id": "brady-richards-park",
+      "property_name": "Richards Park (City of Brady)",
+      "name": "Richards Park (City of Brady) — RV dump station",
+      "operator": "City of Brady",
+      "source_type": "local_government",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Brady",
+      "address": {
+        "street": "1370 Memory Lane",
+        "city": "Brady",
+        "region": "TX",
+        "postal_code": "76825",
+        "country": "US",
+        "precision": "Park physical address published on the City page; verify the dump-station location on site."
+      },
+      "last_checked": "2026-12-06",
+      "verification_scope": "Official City of Brady fee schedule for Richards Park lists a dumping station fee. Not an on-site inspection or confirmation that it is open today.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://www.bradytx.us/956/Richards-Park",
+      "operator_url": "https://www.bradytx.us/956/Richards-Park",
+      "sources": [
+        {
+          "url": "https://www.bradytx.us/956/Richards-Park",
+          "snapshot": "research/brady-richards-park-2026-12-06.txt",
+          "sha256": "4327b5b8b044d6bc3bced5f8946e6e11f4d3c636eb3e1d00ed5c18c5d71e08db",
+          "capture_method": "Direct HTTPS request to the public official page on 2026-12-06; visible text frozen.",
+          "type": "local_government",
+          "supports": [
+            "dump_station",
+            "location",
+            "fee"
+          ],
+          "evidence": "City of Brady Fee Schedule, Richards Park (effective October 1, 2025): “Dumping Station Fee $10 per vehicle and/or camping shelter”. RV space fees ($25 per day) are camping fees; no dump hours or non-camper rule is published."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "documented",
+          "answer": "$10 per vehicle and/or camping shelter (City of Brady fee schedule, effective October 1, 2025).",
+          "source_url": "https://www.bradytx.us/956/Richards-Park"
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "brady-lake-city-of-brady",
+      "property_name": "Brady Lake (City of Brady)",
+      "name": "Brady Lake (City of Brady) — RV dump station",
+      "operator": "City of Brady",
+      "source_type": "local_government",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Brady",
+      "address": {
+        "street": "724 Fife Street",
+        "city": "Brady",
+        "region": "TX",
+        "postal_code": "76825",
+        "country": "US",
+        "precision": "Brady Lake physical address published on the City page; verify the dump-station location on site."
+      },
+      "last_checked": "2026-12-06",
+      "verification_scope": "Official City of Brady fee schedule for Brady Lake lists a dump station fee. Not an on-site inspection or confirmation that it is open today.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://www.bradytx.us/955/Brady-Lake",
+      "operator_url": "https://www.bradytx.us/955/Brady-Lake",
+      "sources": [
+        {
+          "url": "https://www.bradytx.us/955/Brady-Lake",
+          "snapshot": "research/brady-lake-2026-12-06.txt",
+          "sha256": "75ae55cdb42fc077656d53b79392512d783eac3e7b61921f31bec727c75062b1",
+          "capture_method": "Direct HTTPS request to the public official page on 2026-12-06; visible text frozen.",
+          "type": "local_government",
+          "supports": [
+            "dump_station",
+            "location",
+            "fee"
+          ],
+          "evidence": "City of Brady Fee Schedule, Brady Lake (effective October 1, 2025), Other Brady Lake Fees: “Dump Station Fee $10 per use”. The page's winter/summer hours are not assumed to be dump-station hours."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "documented",
+          "answer": "$10 per use (City of Brady fee schedule for Brady Lake, effective October 1, 2025).",
+          "source_url": "https://www.bradytx.us/955/Brady-Lake"
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "wichita-falls-wichita-bend-rv-park",
+      "property_name": "Wichita Bend RV Park (City of Wichita Falls)",
+      "name": "Wichita Bend RV Park (City of Wichita Falls) — RV dump station",
+      "operator": "City of Wichita Falls Parks and Recreation",
+      "source_type": "local_government",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Wichita Falls",
+      "address": {
+        "street": "300 Central Freeway",
+        "city": "Wichita Falls",
+        "region": "TX",
+        "postal_code": null,
+        "country": "US",
+        "precision": "The City page gives “300 Central Freeway (I-44 at Texas Tourist Information Exit)” with no ZIP; the dump station is at the south end of the park."
+      },
+      "last_checked": "2026-12-06",
+      "verification_scope": "Official City of Wichita Falls page says a dump station is at the south end of the RV park. Not an on-site inspection or confirmation that it is open today.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://www.wichitafallstx.gov/274/RV-Park",
+      "operator_url": "https://www.wichitafallstx.gov/274/RV-Park",
+      "sources": [
+        {
+          "url": "https://www.wichitafallstx.gov/274/RV-Park",
+          "snapshot": "research/wichita-bend-rv-park-2026-12-06.txt",
+          "sha256": "8ae57bec8e94ec73a885a09777e2d2f1ed923cc82d7d0168d394068156748e30",
+          "capture_method": "The City server returned 403 to a direct request on 2026-12-06; the public official page was read via web fetch and its visible text frozen.",
+          "type": "local_government",
+          "supports": [
+            "dump_station",
+            "location"
+          ],
+          "evidence": "City of Wichita Falls RV Park page: “A dump station is located at the south end of the park.” The $20 per site per night user fee is a camping fee; no dump-only fee, hours or non-camper rule is published. Phone 940-761-7491."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
     }
   ]
 }
