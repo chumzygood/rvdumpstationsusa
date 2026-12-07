@@ -19690,6 +19690,233 @@
           "source_url": null
         }
       }
+    },
+    {
+      "id": "victoria-rv-park-city-of-victoria",
+      "property_name": "RV Park (City of Victoria)",
+      "name": "RV Park (City of Victoria) — RV dump station",
+      "operator": "City of Victoria Parks and Recreation",
+      "source_type": "local_government",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Victoria",
+      "address": {
+        "street": "2005 N Vine Street",
+        "city": "Victoria",
+        "region": "TX",
+        "postal_code": "77901",
+        "country": "US",
+        "precision": "RV park address published on the City facility page; verify the dump-station location on site."
+      },
+      "last_checked": "2026-12-07",
+      "verification_scope": "Official City of Victoria facility page lists a per-use dump station fee at the City RV Park. Not an on-site inspection or confirmation that it is open today.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://www.victoriatx.org/facilities/facility/details/RV-Park-26",
+      "operator_url": "https://www.victoriatx.org/facilities/facility/details/RV-Park-26",
+      "sources": [
+        {
+          "url": "https://www.victoriatx.org/facilities/facility/details/RV-Park-26",
+          "snapshot": "research/victoria-rv-park-city-of-victoria-2026-12-07.txt",
+          "sha256": "c11f97d5c24c482ff0e27580a2637c62da4f6d2f2bc947f70f86f45f75358ddb",
+          "capture_method": "Direct HTTPS request to the public official page on 2026-12-07; visible text frozen.",
+          "type": "local_government",
+          "supports": [
+            "dump_station",
+            "location",
+            "fee"
+          ],
+          "evidence": "City of Victoria RV Park facility page, Fees: “Nightly rate with full utilities: $15 Dump Station usage (per use): $3”. The $15 nightly rate is a camping fee; the page lists “Hours Monday through Sunday” without times, and no non-camper rule is published. Victoria Parks and Recreation 361-485-3200."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "documented",
+          "answer": "$3 per use (City of Victoria RV Park facility page: “Dump Station usage (per use): $3”).",
+          "source_url": "https://www.victoriatx.org/facilities/facility/details/RV-Park-26"
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "dumas-texhoma-park",
+      "property_name": "Texhoma Park (City of Dumas)",
+      "name": "Texhoma Park (City of Dumas) — RV dump station",
+      "operator": "City of Dumas Parks and Recreation",
+      "source_type": "local_government",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Dumas",
+      "address": {
+        "street": null,
+        "city": "Dumas",
+        "region": "TX",
+        "postal_code": null,
+        "country": "US",
+        "precision": "The City page gives no street address, only directions: “Highway 287 North to 87 West approximately 5/10 mile (just before the railroad tracks) turn right.” Call Parks Director Tomas Carter at (806) 934-0837."
+      },
+      "last_checked": "2026-12-07",
+      "verification_scope": "Official City of Dumas Texhoma Park page says the park offers a dump station. Not an on-site inspection or confirmation that it is open today.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://www.ci.dumas.tx.us/community/recreation/texhoma_park.php",
+      "operator_url": "https://www.ci.dumas.tx.us/community/recreation/texhoma_park.php",
+      "sources": [
+        {
+          "url": "https://www.ci.dumas.tx.us/community/recreation/texhoma_park.php",
+          "snapshot": "research/dumas-texhoma-park-2026-12-07.txt",
+          "sha256": "36e2874514fbbc9f4530523d9fbeba698d26300b986dea0ad5cd4a082887ca37",
+          "capture_method": "Direct HTTPS request to the public official page on 2026-12-07; visible text frozen.",
+          "type": "local_government",
+          "supports": [
+            "dump_station",
+            "location"
+          ],
+          "evidence": "City of Dumas Texhoma Park page: “Texhoma Park offers an electric hookup, a dump station, water station, a picnic area and swings for the children.” The City offers “a complementary 24-hour overnight stay at our RV park” (first come, first served); no dump-only fee, hours or non-camper rule is published. Parks Director (806) 934-0837 (Mon–Thu 7am–5pm, Fri 7am–noon office hours)."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "levelland-rv-park",
+      "property_name": "Levelland R.V. Park (City of Levelland)",
+      "name": "Levelland R.V. Park (City of Levelland) — RV dump station",
+      "operator": "City of Levelland",
+      "source_type": "local_government",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Levelland",
+      "address": {
+        "street": null,
+        "city": "Levelland",
+        "region": "TX",
+        "postal_code": null,
+        "country": "US",
+        "precision": "The City page says: “The RV Park is located south of Levelland on Highway 385, adjacent to Levelland Municipal Airport” (no street number or ZIP). City Hall 806-894-0113."
+      },
+      "last_checked": "2026-12-07",
+      "verification_scope": "Official City of Levelland RV Park page says a free sewage dump station is provided on site. Not an on-site inspection or confirmation that it is open today.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://www.levellandtexas.org/315/Levelland-RV-Park",
+      "operator_url": "https://www.levellandtexas.org/315/Levelland-RV-Park",
+      "sources": [
+        {
+          "url": "https://www.levellandtexas.org/315/Levelland-RV-Park",
+          "snapshot": "research/levelland-rv-park-2026-12-07.txt",
+          "sha256": "f085cd2b189c4e0e6febcf55a2a5f847bd8fb9bcd464a077869a1b7c4c99fa7c",
+          "capture_method": "Direct HTTPS request to the public official page on 2026-12-07; visible text frozen.",
+          "type": "local_government",
+          "supports": [
+            "dump_station",
+            "location",
+            "fee"
+          ],
+          "evidence": "City of Levelland R.V. Park page: “Free Sewage Dump Station: A sewage dump station is provided on site for campers entering or leaving the park. However, campers cannot be set up at the dump station and there can be no direct hookup to the dump station from a parked camper.” Camper spaces are free for up to 3 nights (Ordinance 1094, May 5, 2025); no dump hours are published, and the “campers entering or leaving the park” wording is quoted rather than read as a rule for other visitors."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "documented",
+          "answer": "Free (City of Levelland: “Free Sewage Dump Station”).",
+          "source_url": "https://www.levellandtexas.org/315/Levelland-RV-Park"
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
     }
   ]
 }
