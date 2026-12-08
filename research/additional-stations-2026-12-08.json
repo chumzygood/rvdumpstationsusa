@@ -1,0 +1,87 @@
+[
+  {
+    "id": "muleshoe-ray-and-donna-west-free-rv-park",
+    "property_name": "Ray and Donna West Free RV Park (City of Muleshoe)",
+    "name": "Ray and Donna West Free RV Park (City of Muleshoe) — RV dump station",
+    "operator": "Muleshoe Heritage Foundation and the City of Muleshoe",
+    "source_type": "local_government",
+    "state": "Texas",
+    "state_code": "TX",
+    "city": "Muleshoe",
+    "address": {
+      "street": "1918 W American Blvd (U.S. Hwy 84)",
+      "city": "Muleshoe",
+      "region": "TX",
+      "postal_code": null,
+      "country": "US",
+      "precision": "RV park street address published on the City page (no ZIP given); verify the dump-station location on site."
+    },
+    "last_checked": "2026-12-08",
+    "verification_scope": "Official City of Muleshoe RV park page says a free sewage dump station is provided on site. Not an on-site inspection or confirmation that it is open today.",
+    "park_status": "Operating status not confirmed; check operator",
+    "alerts": [],
+    "source_url": "https://www.city-of-muleshoe.com/explore/ray_and_donna_west_free_rv_park.php",
+    "operator_url": "https://www.city-of-muleshoe.com/explore/ray_and_donna_west_free_rv_park.php",
+    "sources": [
+      {
+        "url": "https://www.city-of-muleshoe.com/explore/ray_and_donna_west_free_rv_park.php",
+        "snapshot": "research/muleshoe-ray-and-donna-west-free-rv-park-2026-12-08.txt",
+        "sha256": "6b769ed3d14ba378d7313022a0222626dd3cb239631ebcd226ce0cb9c29ef396",
+        "capture_method": "Direct HTTPS request to the public official page on 2026-12-08; visible text frozen.",
+        "type": "local_government",
+        "supports": [
+          "dump_station",
+          "location",
+          "fee"
+        ],
+        "evidence": "City of Muleshoe Ray and Donna West Free RV Park page: “The Ray and Donna West Free RV Park is operated by the Muleshoe Heritage Foundation and the City of Muleshoe and is located at 1918 W American Blvd. (U.S. Hwy 84).” “Free Sewage Dump Station: A sewage dump station is provided on site for RVs needing the facility. It is not to be used as a campsite.” Camper spaces are free for 3 consecutive nights (extended stays $25/day by permit at City Hall, 215 South 1st Street, 806-272-4528); no dump hours are published."
+      }
+    ],
+    "question_overrides": {
+      "fee": {
+        "status": "documented",
+        "answer": "Free (City of Muleshoe: “Free Sewage Dump Station”).",
+        "source_url": "https://www.city-of-muleshoe.com/explore/ray_and_donna_west_free_rv_park.php"
+      }
+    }
+  },
+  {
+    "id": "pampa-recreation-park-rv-park",
+    "property_name": "RV Park at Recreation Park (City of Pampa)",
+    "name": "RV Park at Recreation Park (City of Pampa) — RV dump stations",
+    "operator": "City of Pampa Parks and Recreation",
+    "source_type": "local_government",
+    "state": "Texas",
+    "state_code": "TX",
+    "city": "Pampa",
+    "address": {
+      "street": "100 RV Dr",
+      "city": "Pampa",
+      "region": "TX",
+      "postal_code": "79065",
+      "country": "US",
+      "precision": "Address from the page footer (“PARKS & REC INFORMATION 100 rv Dr, Pampa, TX 79065 (806) 669-1044”); the page says “Pampa's RV/Camping Site is located on the west side of Recreation Park” and the dump stations are northeast of the group shelter building."
+    },
+    "last_checked": "2026-12-08",
+    "verification_scope": "Official City of Pampa RV Park page says two sanitary dump stations are in the park. Not an on-site inspection or confirmation that they are open today.",
+    "park_status": "Operating status not confirmed; check operator",
+    "alerts": [],
+    "source_url": "https://www.cityofpampa.org/departments/community_services/recreation/recreation_park/rv_park.php",
+    "operator_url": "https://www.cityofpampa.org/departments/community_services/recreation/recreation_park/rv_park.php",
+    "sources": [
+      {
+        "url": "https://www.cityofpampa.org/departments/community_services/recreation/recreation_park/rv_park.php",
+        "snapshot": "research/pampa-recreation-park-rv-park-2026-12-08.txt",
+        "sha256": "5508a9bb4400081d47b23c4e55fe9f31cb5b0760bfe9c49d873d95f25226b6bf",
+        "capture_method": "Direct HTTPS request to the public official page on 2026-12-08; visible text frozen.",
+        "type": "local_government",
+        "supports": [
+          "dump_station",
+          "location"
+        ],
+        "evidence": "City of Pampa RV Park page: “Pampa's RV/Camping Site is located on the west side of Recreation Park” … “Two sanitary dump stations are located northeast of the group shelter building.” RV-site fees are “$15.00/night (Sunday through Thursday nights) $20.00/night (Friday or Saturday nights)” (camping fees, not a dump fee); no dump-only fee, hours or non-camper rule is published. Parks & Rec (806) 669-1044."
+      }
+    ],
+    "question_overrides": {}
+  }
+]
