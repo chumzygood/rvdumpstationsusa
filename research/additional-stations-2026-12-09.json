@@ -1,0 +1,118 @@
+[
+  {
+    "id": "kickapoo-cavern",
+    "name": "Kickapoo Cavern State Park — RV dump station",
+    "property_name": "Kickapoo Cavern State Park",
+    "operator": "Texas Parks and Wildlife Department",
+    "source_type": "state_park_agency",
+    "state": "Texas",
+    "state_code": "TX",
+    "city": "Brackettville",
+    "address": {
+      "street": "20939 RR 674",
+      "city": "Brackettville",
+      "region": "TX",
+      "postal_code": "78832",
+      "country": "US",
+      "precision": "Park/property address, not the exact dump-station entrance."
+    },
+    "last_checked": "2026-12-09",
+    "verification_scope": "Official operator lists the dump-station amenity. Not an on-site inspection or confirmation that it is open today. One record per park, not per lane or physical outlet.",
+    "park_status": "Open with alerts",
+    "alerts": [
+      {
+        "text": "Screwworm Alert: New world screwworm has been found in parts of Texas. Check your pets and livestock often.",
+        "url": "https://tpwd.texas.gov/state-parks/park-information/notices/screwworm-alert"
+      }
+    ],
+    "source_url": "https://tpwd.texas.gov/state-parks/parks-map",
+    "operator_url": "https://tpwd.texas.gov/state-parks/kickapoo-cavern",
+    "sources": [
+      {
+        "url": "https://tpwd.texas.gov/state-parks/parks-map",
+        "type": "state_park_agency",
+        "supports": [
+          "dump_station",
+          "name",
+          "address",
+          "city",
+          "park_status"
+        ],
+        "snapshot": "research/tpwd-parks-map-kickapoo-cavern-2026-12-09.json",
+        "sha256": "5bae5d4ab40d0a85c6c536b7df1f6538d1ce5b2fdce0561122c2a183dbaf6426",
+        "capture_method": "Direct HTTPS request to the TPWD parks-map page on 2026-12-09; the embedded directory record for this park frozen as JSON.",
+        "evidence": "TPWD public park-directory record idname=kickapoo-cavern captured 2026-12-09: amenities contains dump_station; status “Open with alerts”; address 20939 RR 674, Brackettville 78832. This verifies a listed facility, not live availability."
+      },
+      {
+        "url": "https://tpwd.texas.gov/state-parks/kickapoo-cavern",
+        "type": "state_park_agency",
+        "supports": [
+          "park_information"
+        ],
+        "snapshot": "research/kickapoo-cavern-home-2026-12-09.txt",
+        "sha256": "777eae532d4aceb8eed79d1b730b2783691f88cfe1d5f16ca56b3a169d440507",
+        "capture_method": "Direct HTTPS request to the public official page on 2026-12-09; visible text frozen.",
+        "evidence": "TPWD Kickapoo Cavern State Park page: “Gate Hours : Friday - Sunday: 7 a.m. - 10 p.m. Monday: 7 a.m. - 4:30 p.m. Headquarters Hours: Friday - Monday: 8:30 a.m. - 4:30 p.m. Park Closed : Tuesday - Thursday.” Entrance fee Adult $3 daily. The page does not mention the dump station, a dump fee or dump hours.",
+        "dump_mentions": []
+      }
+    ],
+    "question_overrides": {}
+  },
+  {
+    "id": "austin-water-walnut-creek-receiving-station",
+    "property_name": "Walnut Creek Wastewater Treatment Plant receiving station (Austin Water, City of Austin)",
+    "name": "Walnut Creek Wastewater Treatment Plant (Austin Water) — RV sewage discharge",
+    "operator": "Austin Water (City of Austin)",
+    "source_type": "local_government",
+    "state": "Texas",
+    "state_code": "TX",
+    "city": "Austin",
+    "address": {
+      "street": "7113 East Martin Luther King Jr. Blvd. (FM 969)",
+      "city": "Austin",
+      "region": "TX",
+      "postal_code": null,
+      "country": "US",
+      "precision": "Receiving-station address published by Austin Water (no ZIP given). The plant is under construction; follow posted traffic rules."
+    },
+    "last_checked": "2026-12-09",
+    "verification_scope": "Official Austin Water Liquid Waste Hauler Program page says the Walnut Creek receiving station accepts sewage discharge from personally owned RV holding tanks. Not an on-site inspection or confirmation that it is open today.",
+    "park_status": "Operating status not confirmed; check operator",
+    "alerts": [
+      {
+        "text": "Austin Water traffic notice: ongoing construction at the Walnut Creek Wastewater Treatment Plant; do not exceed the posted 10 mph speed limit.",
+        "url": "https://www.austintexas.gov/water/liquid-waste-hauler-program"
+      }
+    ],
+    "source_url": "https://www.austintexas.gov/water/liquid-waste-hauler-program",
+    "operator_url": "https://www.austintexas.gov/water/liquid-waste-hauler-program",
+    "sources": [
+      {
+        "url": "https://www.austintexas.gov/water/liquid-waste-hauler-program",
+        "snapshot": "research/austin-water-walnut-creek-receiving-station-2026-12-09.txt",
+        "sha256": "a5488deffb5bf9915e5f470f2ab566151b9533a857fc77865810d31acec86c2c",
+        "capture_method": "Direct HTTPS request to the public official page on 2026-12-09; visible text frozen.",
+        "type": "local_government",
+        "supports": [
+          "dump_station",
+          "location",
+          "hours",
+          "non_guest_access"
+        ],
+        "evidence": "Austin Water Liquid Waste Hauler Program page: “The City's approved receiving station is located at the Walnut Creek Wastewater Treatment Plant, 7113 East Martin Luther King Jr. Blvd. (FM 969) .” “The facility also accommodates sewage discharge from personally owned recreational vehicle (RV) sewage holding tanks. Rental RVs are not eligible.” “Hours: Monday–Friday: 6:30 a.m.–2:30 p.m. Saturday: 7 a.m.–2:45 p.m. Closed Sundays and City holidays.” Special note: “Discharging requires a 4-inch hose or 4-inch adapter.” No RV dump fee is published on the page."
+      }
+    ],
+    "question_overrides": {
+      "hours": {
+        "status": "documented",
+        "answer": "Monday–Friday 6:30 a.m.–2:30 p.m.; Saturday 7 a.m.–2:45 p.m.; closed Sundays and City holidays (Austin Water receiving-station hours).",
+        "source_url": "https://www.austintexas.gov/water/liquid-waste-hauler-program"
+      },
+      "non_guest_access": {
+        "status": "documented",
+        "answer": "Accepts sewage from personally owned RV holding tanks; rental RVs are not eligible (Austin Water).",
+        "source_url": "https://www.austintexas.gov/water/liquid-waste-hauler-program"
+      }
+    }
+  }
+]

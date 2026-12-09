@@ -1,0 +1,72 @@
+{
+  "url": "https://tpwd.texas.gov/state-parks/parks-map",
+  "captured": "2026-12-09",
+  "record": {
+    "noburnban": true,
+    "city": "Brackettville",
+    "sub_name": "State Park",
+    "name": "Kickapoo Cavern State Park",
+    "phone": "(830) 563-2342",
+    "url": "https://tpwd.texas.gov/state-parks/kickapoo-cavern",
+    "image": "https://tpwd.texas.gov/state-parks/kickapoo-cavern/gallery/kickapoo-cavern",
+    "idname": "kickapoo-cavern",
+    "long": "-100.452465",
+    "notices": [
+      {
+        "url": "https://tpwd.texas.gov/state-parks/park-information/notices/screwworm-alert",
+        "message": "&lt;h3&gt;Screwworm Alert&lt;/h3&gt;\r\n&lt;p&gt;&lt;a href='https://tpwd.texas.gov/huntwild/wild/diseases/screwworm/' data-linktype='external' data-val='https://tpwd.texas.gov/huntwild/wild/diseases/screwworm/'&gt;New world screwworm &lt;/a&gt;has been found in parts of Texas.&amp;nbsp;&lt;/p&gt;\r\n&lt;p&gt;&lt;strong&gt;Check your pets and livestock often.&lt;/strong&gt; If you see unusual wounds or maggots, &lt;strong&gt;do not move the animal&lt;/strong&gt;. Call the Texas Animal Health Commission at (800) 550‑8242 or contact a private veterinarian.&lt;/p&gt;\r\n&lt;p&gt;For &lt;strong&gt;wildlife&lt;/strong&gt; with suspicious wounds or maggots, notify park staff or call (512) 389‑4505.&amp;nbsp;&lt;/p&gt;",
+        "short": "&lt;h2&gt;Park Alert&lt;/h2&gt;",
+        "type": "alert"
+      }
+    ],
+    "blurb_text": "With nearly 6,400 acres in the southwestern Hill Country, the park is relat...",
+    "status": "Open with alerts",
+    "location": {
+      "city": "Brackettville",
+      "name": "",
+      "zip": "78832",
+      "twitter": "",
+      "facebook_id": "",
+      "longitude": "-100.452465",
+      "note": "",
+      "phone": "(830) 563-2342",
+      "facebook": "",
+      "address": "20939 RR 674",
+      "latitude": "29.610016",
+      "amenities": [
+        "dump_station",
+        "group_camp",
+        "hiking_trails",
+        "mountain_biking",
+        "overnight_group_fac",
+        "store",
+        "picnic",
+        "restrooms",
+        "showers",
+        "tent_camp",
+        "water/elec/sewer_camp",
+        "wheelchair",
+        "wifi"
+      ],
+      "email": "KickapooCavernSP@tpwd.texas.gov",
+      "instagram": ""
+    },
+    "full_name": "Kickapoo Cavern State Park",
+    "lat": "29.610016",
+    "amenities": [
+      "dump_station",
+      "group_camp",
+      "hiking_trails",
+      "mountain_biking",
+      "overnight_group_fac",
+      "store",
+      "picnic",
+      "restrooms",
+      "showers",
+      "tent_camp",
+      "water/elec/sewer_camp",
+      "wheelchair",
+      "wifi"
+    ]
+  }
+}
