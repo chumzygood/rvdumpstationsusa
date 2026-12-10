@@ -20245,6 +20245,105 @@
           "source_url": null
         }
       }
+    },
+    {
+      "id": "kerrville-schreiner-park",
+      "property_name": "Kerrville-Schreiner Park (City of Kerrville)",
+      "name": "Kerrville-Schreiner Park — RV dump station",
+      "operator": "City of Kerrville Parks and Recreation",
+      "source_type": "local_government",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Kerrville",
+      "address": {
+        "street": "2385 Bandera Highway",
+        "city": "Kerrville",
+        "region": "TX",
+        "postal_code": "78028",
+        "country": "US",
+        "precision": "Park address published by the City; the dump station is near the Hillside Mountain View Loop per the City RV sites page. Verify on site."
+      },
+      "last_checked": "2026-12-10",
+      "verification_scope": "Official City of Kerrville pages list a dump station at Kerrville-Schreiner Park and a trailer dump station fee for RVs not registered as overnight guests. Not an on-site inspection or confirmation that it is open today.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://www.kerrvilletx.gov/1742/RV-and-Tent-Sites",
+      "operator_url": "https://www.kerrvilletx.gov/318/Kerrville-Schreiner-Park",
+      "sources": [
+        {
+          "url": "https://www.kerrvilletx.gov/1742/RV-and-Tent-Sites",
+          "snapshot": "research/kerrville-schreiner-park-rv-sites-2026-12-10.txt",
+          "sha256": "328f0c04064673bda333c0daa98d1343420c0591417c24bad9c31a4a73e5cdf6",
+          "capture_method": "Direct HTTPS request to the public official page on 2026-12-10; visible text frozen.",
+          "type": "local_government",
+          "supports": [
+            "dump_station"
+          ],
+          "evidence": "City of Kerrville RV and Tent Sites page: “30-amp Hook-Up (Water only) Hillside Mountain View Loop Pull-thru and back-in RV sites. Dump station nearby.”"
+        },
+        {
+          "url": "https://www.kerrvilletx.gov/831/KSP-Fees",
+          "snapshot": "research/kerrville-schreiner-park-fees-2026-12-10.txt",
+          "sha256": "c416924a9eac5e73effe83ed4b174b3a5a1df663d5f64954cc44c9797fd2d5a2",
+          "capture_method": "Direct HTTPS request to the public official PDF on 2026-12-10; text extracted with pdftotext -layout and frozen.",
+          "type": "local_government",
+          "supports": [
+            "fee",
+            "non_guest_access",
+            "location"
+          ],
+          "evidence": "City of Kerrville KSP Fees PDF (text extracted with pdftotext): “Trailer Dump Station Fee $25.00 For RVs not registered as overnight guests.” Header: “2385 Bandera Highway; Kerrville, Texas 78028”."
+        },
+        {
+          "url": "https://www.kerrvilletx.gov/318/Kerrville-Schreiner-Park",
+          "snapshot": "research/kerrville-schreiner-park-home-2026-12-10.txt",
+          "sha256": "8a1f8129eb1a8895fdf39d67799acb484dc9e450714725c1628a817b6fcf311b",
+          "capture_method": "Direct HTTPS request to the public official page on 2026-12-10; visible text frozen.",
+          "type": "local_government",
+          "supports": [
+            "location",
+            "park_information"
+          ],
+          "evidence": "City of Kerrville Kerrville-Schreiner Park page: “Visit Us 2385 Bandera Highway Kerrville, Texas 78028 (830) 257-7300 kerrpark@kerrvilletx.gov Hours of Operation Monday - Sunday 8:00 a.m. - 5:00 p.m. Open seven days a week, excluding holidays.” (park office hours; dump-station hours are not published)."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "documented",
+          "answer": "$25 trailer dump station fee for RVs not registered as overnight guests (City of Kerrville KSP Fees). A fee for registered campers is not published.",
+          "source_url": "https://www.kerrvilletx.gov/831/KSP-Fees"
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "documented",
+          "answer": "Yes, for a $25 trailer dump station fee; the City fee schedule lists it for RVs not registered as overnight guests.",
+          "source_url": "https://www.kerrvilletx.gov/831/KSP-Fees"
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
     }
   ]
 }
