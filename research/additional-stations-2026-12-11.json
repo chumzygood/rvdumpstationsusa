@@ -1,0 +1,80 @@
+[
+  {
+    "id": "usace-granger-taylor-park",
+    "property_name": "Taylor Park — Granger Lake",
+    "name": "Taylor Park — Granger Lake — RV dump station",
+    "operator": "U.S. Army Corps of Engineers",
+    "source_type": "federal_usace",
+    "state": "Texas",
+    "state_code": "TX",
+    "city": "Granger Lake area",
+    "address": {
+      "street": null,
+      "city": "Granger Lake area",
+      "region": "TX",
+      "postal_code": null,
+      "country": "US",
+      "precision": "Street address not confirmed. This is a lake-area listing, not a municipal-city or precise-entrance claim; follow the official operator directions (Granger Lake project office (512) 859-2668)."
+    },
+    "last_checked": "2026-12-11",
+    "verification_scope": "Official USACE Granger Lake Corps Parks page lists a centrally located dump station at this Class A campground. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+    "park_status": "Operating status not confirmed; check operator",
+    "alerts": [],
+    "source_url": "https://www.swf-wc.usace.army.mil/granger/Recreation/Parks/Corpsparks.shtml",
+    "operator_url": "https://www.swf-wc.usace.army.mil/granger/Recreation/Parks/Corpsparks.shtml",
+    "sources": [
+      {
+        "url": "https://www.swf-wc.usace.army.mil/granger/Recreation/Parks/Corpsparks.shtml",
+        "snapshot": "research/usace-granger-corpsparks-2026-12-11.txt",
+        "sha256": "688053c5614d6dbc45ec209025d4fb79acd0b869e69c63577026e2fedb25ba3c",
+        "capture_method": "Direct HTTPS request to the official USACE page on 2026-12-11; visible text frozen.",
+        "type": "federal_usace",
+        "supports": [
+          "dump_station",
+          "location",
+          "park_information"
+        ],
+        "evidence": "USACE Granger Lake Corps Parks page: “Wilson H. Fox, Taylor, and Willis Creek Parks Three parks that offer camping in class A campgrounds. These parks have the following amenities centrally located: - Restrooms with showers, hot water and flush toilets - Dump Station (dumping of gray water on ground is prohibited)” “Taylor Park Campground: 48 Class A campsites” “Park entrance hours are from 6:00am - 10:00pm.” (park entrance hours; dump-station hours are not published)."
+      }
+    ]
+  },
+  {
+    "id": "usace-granger-willis-creek-park",
+    "property_name": "Willis Creek Park — Granger Lake",
+    "name": "Willis Creek Park — Granger Lake — RV dump station",
+    "operator": "U.S. Army Corps of Engineers",
+    "source_type": "federal_usace",
+    "state": "Texas",
+    "state_code": "TX",
+    "city": "Granger Lake area",
+    "address": {
+      "street": null,
+      "city": "Granger Lake area",
+      "region": "TX",
+      "postal_code": null,
+      "country": "US",
+      "precision": "Street address not confirmed. This is a lake-area listing, not a municipal-city or precise-entrance claim; follow the official operator directions (Granger Lake project office (512) 859-2668)."
+    },
+    "last_checked": "2026-12-11",
+    "verification_scope": "Official USACE Granger Lake Corps Parks page lists a centrally located dump station at this Class A campground. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+    "park_status": "Operating status not confirmed; check operator",
+    "alerts": [],
+    "source_url": "https://www.swf-wc.usace.army.mil/granger/Recreation/Parks/Corpsparks.shtml",
+    "operator_url": "https://www.swf-wc.usace.army.mil/granger/Recreation/Parks/Corpsparks.shtml",
+    "sources": [
+      {
+        "url": "https://www.swf-wc.usace.army.mil/granger/Recreation/Parks/Corpsparks.shtml",
+        "snapshot": "research/usace-granger-corpsparks-2026-12-11.txt",
+        "sha256": "688053c5614d6dbc45ec209025d4fb79acd0b869e69c63577026e2fedb25ba3c",
+        "capture_method": "Direct HTTPS request to the official USACE page on 2026-12-11; visible text frozen.",
+        "type": "federal_usace",
+        "supports": [
+          "dump_station",
+          "location",
+          "park_information"
+        ],
+        "evidence": "USACE Granger Lake Corps Parks page: “Wilson H. Fox, Taylor, and Willis Creek Parks Three parks that offer camping in class A campgrounds. These parks have the following amenities centrally located: - Restrooms with showers, hot water and flush toilets - Dump Station (dumping of gray water on ground is prohibited)” “Willis Creek Park Campground: 27 Class A campsites, 4 with full sewer hookups. (Year Round)” “Park entrance hours are from 6:00am - 10:00pm.” (park entrance hours; dump-station hours are not published)."
+      }
+    ]
+  }
+]
