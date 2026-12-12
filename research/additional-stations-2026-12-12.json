@@ -1,0 +1,102 @@
+[
+  {
+    "id": "lnra-brackenridge-park-campground",
+    "property_name": "Brackenridge Park & Campground (LNRA, Lake Texana)",
+    "name": "Brackenridge Park & Campground (LNRA, Lake Texana) — RV dump station",
+    "operator": "Lavaca-Navidad River Authority (LNRA)",
+    "source_type": "local_government",
+    "state": "Texas",
+    "state_code": "TX",
+    "city": "Edna",
+    "address": {
+      "street": "891 Brackenridge Parkway",
+      "city": "Edna",
+      "region": "TX",
+      "postal_code": "77957",
+      "country": "US",
+      "precision": "Campground address published on the official Brackenridge Recreation Complex site; the disposal station is at the campground entrance and at the exit. Campground office 361-782-5456."
+    },
+    "last_checked": "2026-12-12",
+    "verification_scope": "Official LNRA Brackenridge Recreation Complex Camping Rates page lists sanitary disposal stations at this campground. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+    "park_status": "Operating status not confirmed; check operator",
+    "alerts": [],
+    "source_url": "https://www.brackenridgepark.com/p/accommodations/camping-rates",
+    "operator_url": "https://www.brackenridgepark.com/p/accommodations/camping-rates",
+    "sources": [
+      {
+        "url": "https://www.brackenridgepark.com/p/accommodations/camping-rates",
+        "snapshot": "research/lnra-brackenridge-camping-rates-2026-12-12.txt",
+        "sha256": "6c0375b7dc199c7c51ec412064101172dcbd4f7f41b329d7a44071a935a752da",
+        "capture_method": "Direct HTTPS request to the public official page on 2026-12-12; visible text frozen.",
+        "type": "local_government",
+        "supports": [
+          "dump_station",
+          "location"
+        ],
+        "evidence": "Brackenridge Recreation Complex Camping Rates page: “There are four sanitary disposal stations. In Brackenridge Park, one is located at the entrance to the campground and one is at the exit of the campground. In Texana Park, one is located at the entrance/exit of the campground.” No dump-only fee, hours or non-camper rule is published; campsite rates are not assumed to be dump fees."
+      },
+      {
+        "url": "https://www.brackenridgepark.com/p/about",
+        "snapshot": "research/lnra-brackenridge-about-2026-12-12.txt",
+        "sha256": "fec63e1718d95c6691891eed5999c07e2d4c5f8fe6509d0e0fe3c5346270058c",
+        "capture_method": "Direct HTTPS request to the public official page on 2026-12-12; visible text frozen.",
+        "type": "local_government",
+        "supports": [
+          "operator"
+        ],
+        "evidence": "Brackenridge Recreation Complex About page: “The complex is owned and operated by the Lavaca-Navidad River Authority.”"
+      }
+    ],
+    "question_overrides": {}
+  },
+  {
+    "id": "lnra-texana-park-campground",
+    "property_name": "Texana Park & Campground (LNRA, Lake Texana)",
+    "name": "Texana Park & Campground (LNRA, Lake Texana) — RV dump station",
+    "operator": "Lavaca-Navidad River Authority (LNRA)",
+    "source_type": "local_government",
+    "state": "Texas",
+    "state_code": "TX",
+    "city": "Edna",
+    "address": {
+      "street": "46 Park Rd 1",
+      "city": "Edna",
+      "region": "TX",
+      "postal_code": "77957",
+      "country": "US",
+      "precision": "Campground address published on the official Brackenridge Recreation Complex site; the disposal station is at the campground entrance/exit. Campground office 361-782-5718."
+    },
+    "last_checked": "2026-12-12",
+    "verification_scope": "Official LNRA Brackenridge Recreation Complex Camping Rates page lists sanitary disposal stations at this campground. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+    "park_status": "Operating status not confirmed; check operator",
+    "alerts": [],
+    "source_url": "https://www.brackenridgepark.com/p/accommodations/camping-rates",
+    "operator_url": "https://www.brackenridgepark.com/p/accommodations/camping-rates",
+    "sources": [
+      {
+        "url": "https://www.brackenridgepark.com/p/accommodations/camping-rates",
+        "snapshot": "research/lnra-brackenridge-camping-rates-2026-12-12.txt",
+        "sha256": "6c0375b7dc199c7c51ec412064101172dcbd4f7f41b329d7a44071a935a752da",
+        "capture_method": "Direct HTTPS request to the public official page on 2026-12-12; visible text frozen.",
+        "type": "local_government",
+        "supports": [
+          "dump_station",
+          "location"
+        ],
+        "evidence": "Brackenridge Recreation Complex Camping Rates page: “There are four sanitary disposal stations. In Brackenridge Park, one is located at the entrance to the campground and one is at the exit of the campground. In Texana Park, one is located at the entrance/exit of the campground.” No dump-only fee, hours or non-camper rule is published; campsite rates are not assumed to be dump fees."
+      },
+      {
+        "url": "https://www.brackenridgepark.com/p/about",
+        "snapshot": "research/lnra-brackenridge-about-2026-12-12.txt",
+        "sha256": "fec63e1718d95c6691891eed5999c07e2d4c5f8fe6509d0e0fe3c5346270058c",
+        "capture_method": "Direct HTTPS request to the public official page on 2026-12-12; visible text frozen.",
+        "type": "local_government",
+        "supports": [
+          "operator"
+        ],
+        "evidence": "Brackenridge Recreation Complex About page: “The complex is owned and operated by the Lavaca-Navidad River Authority.”"
+      }
+    ],
+    "question_overrides": {}
+  }
+]
