@@ -1,0 +1,41 @@
+[
+  {
+    "id": "gbra-lake-wood-park",
+    "property_name": "Lake Wood Park (GBRA)",
+    "name": "Lake Wood Park (GBRA) — RV dump station",
+    "operator": "Guadalupe-Blanco River Authority (GBRA)",
+    "source_type": "local_government",
+    "state": "Texas",
+    "state_code": "TX",
+    "city": "Gonzales",
+    "address": {
+      "street": "167 County Road 254",
+      "city": "Gonzales",
+      "region": "TX",
+      "postal_code": "78629",
+      "country": "US",
+      "precision": "Park address published on the GBRA page; the dump station is at the park headquarters (about 3 miles south on FM 2091 from U.S. 90-A). Park phone 830-672-2779."
+    },
+    "last_checked": "2026-12-13",
+    "verification_scope": "Official GBRA Lake Wood Park page lists a dump station at park headquarters. Not an on-site inspection or confirmation that it is open today. One record per property.",
+    "park_status": "Operating status not confirmed; check operator",
+    "alerts": [],
+    "source_url": "https://www.gbra.org/recreation/lake-wood-park/",
+    "operator_url": "https://www.gbra.org/recreation/lake-wood-park/",
+    "sources": [
+      {
+        "url": "https://www.gbra.org/recreation/lake-wood-park/",
+        "snapshot": "research/gbra-lake-wood-park-2026-12-13.txt",
+        "sha256": "be1e532617bc55603c52576ffa31343a5d8af15510bc3e27a1fc581184861b34",
+        "capture_method": "Direct HTTPS request to the public official page on 2026-12-13; visible text frozen.",
+        "type": "local_government",
+        "supports": [
+          "dump_station",
+          "location"
+        ],
+        "evidence": "GBRA Lake Wood Park page, RV Camping amenities: “Pull-Through 3 sites Water, 30-amp or 50-amp electrical hook-ups No sewer, dump station at park headquarters”. Directions: “Turn on FM 2091 South at the Lake Wood sign and head south for about 3 miles to the Park Headquarters Building.” The page also says “DAY USE FEE: $10.00 per vehicle per day, for all vehicles entering the park.” — a park entry fee, not a published dump-only fee; no dump hours or non-camper rule is published."
+      }
+    ],
+    "question_overrides": {}
+  }
+]
