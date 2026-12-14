@@ -20743,6 +20743,82 @@
           "source_url": null
         }
       }
+    },
+    {
+      "id": "usace-wrightpatman-oak-park",
+      "property_name": "Oak Park — Wright Patman Lake",
+      "name": "Oak Park — Wright Patman Lake — RV dump station",
+      "operator": "U.S. Army Corps of Engineers",
+      "source_type": "federal_usace",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Wright Patman Lake area",
+      "address": {
+        "street": null,
+        "city": "Wright Patman Lake area",
+        "region": "TX",
+        "postal_code": null,
+        "country": "US",
+        "precision": "Street address not confirmed. This is a lake-area listing, not a municipal-city or precise-entrance claim; follow the official operator directions (Wright Patman Lake project office)."
+      },
+      "last_checked": "2026-12-14",
+      "verification_scope": "Official USACE Wright Patman Lake Corps Parks page says a dump station is located within this day-use park (open April 1 - October 31). Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://www.swf-wc.usace.army.mil/wrightpatman/Recreation/Parks/Corpsparks.shtml",
+      "operator_url": "https://www.swf-wc.usace.army.mil/wrightpatman/Recreation/Parks/Corpsparks.shtml",
+      "sources": [
+        {
+          "url": "https://www.swf-wc.usace.army.mil/wrightpatman/Recreation/Parks/Corpsparks.shtml",
+          "snapshot": "research/usace-wrightpatman-corpsparks-2026-12-14.txt",
+          "sha256": "5bdea5ee14310917235d6e7df74626a095e9049121d45f98bec5e96c0a52aafc",
+          "capture_method": "Direct HTTPS request to the official USACE page on 2026-12-14; visible text frozen.",
+          "type": "federal_usace",
+          "supports": [
+            "dump_station",
+            "location",
+            "park_information"
+          ],
+          "evidence": "USACE Wright Patman Lake Corps Parks page, Oak Park: “Oak Park is a day use facility open from April 1 - Oct 31.” … “Oak Park has 25 picnic sites with tables and upright grills which may be used on a first come - first served basis from 8:00 A.M. until 8:00 P.M. at no charge. Water and electricity are not supplied to these sites. A dump station is located within the park.” “Fees: Day use pavilion $25. Open April 1 - October 31.” (park season and day-use hours; dump-station hours and fee are not published)."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "documented",
+          "answer": "USACE: “Oak Park is a day use facility open from April 1 - Oct 31.” (park season; a separate dump-station season is not stated).",
+          "source_url": "https://www.swf-wc.usace.army.mil/wrightpatman/Recreation/Parks/Corpsparks.shtml"
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
     }
   ]
 }
