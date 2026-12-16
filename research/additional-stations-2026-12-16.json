@@ -1,0 +1,48 @@
+[
+  {
+    "id": "lewisville-lake-park-rv-campground",
+    "property_name": "Lake Park RV Campground (City of Lewisville)",
+    "name": "Lake Park RV Campground (City of Lewisville) — RV dump station",
+    "operator": "City of Lewisville Parks and Recreation",
+    "source_type": "local_government",
+    "state": "Texas",
+    "state_code": "TX",
+    "city": "Lewisville",
+    "address": {
+      "street": "1900 Kingfisher Drive",
+      "city": "Lewisville",
+      "region": "TX",
+      "postal_code": null,
+      "country": "US",
+      "precision": "Campground address published on the City page (“The Lake Park RV Campground is located at 1900 Kingfisher Drive.”); ZIP not published there. Campground phone 972.219.3742."
+    },
+    "last_checked": "2026-12-16",
+    "verification_scope": "Official City of Lewisville RV Campground page lists a free dumping station among the Lake Park RV Campground amenities. Not an on-site inspection or confirmation that it is open today. One record per property.",
+    "park_status": "Operating status not confirmed; check operator",
+    "alerts": [],
+    "source_url": "https://www.cityoflewisville.com/facilities/rv-campground",
+    "operator_url": "https://www.cityoflewisville.com/facilities/rv-campground",
+    "sources": [
+      {
+        "url": "https://www.cityoflewisville.com/facilities/rv-campground",
+        "snapshot": "research/lewisville-lake-park-rv-campground-2026-12-16.txt",
+        "sha256": "14631e273fbbabd952b70a1b3d7cb7728e971bfc2999767f729600443ccdb5d3",
+        "capture_method": "City server returned 403 to direct requests; the public official page was read via web fetch on 2026-12-16 and its visible text frozen.",
+        "type": "local_government",
+        "supports": [
+          "dump_station",
+          "location",
+          "fee"
+        ],
+        "evidence": "City of Lewisville RV Campground page: “The Lake Park RV Campground is located at 1900 Kingfisher Drive.” … “Amenities include: 2 restroom/shower facilities coin-operated washer/dryers free dumping station free wi-fi” … “Make a reservation by calling 972.219.3742”. Campsite fees are paid by credit card (“All fees are payable upon arrival and may be paid by credit card only.”); no dump hours or non-camper rule is published."
+      }
+    ],
+    "question_overrides": {
+      "fee": {
+        "status": "documented",
+        "answer": "City of Lewisville lists a “free dumping station” among the Lake Park RV Campground amenities (whether non-campers may use it is not stated).",
+        "source_url": "https://www.cityoflewisville.com/facilities/rv-campground"
+      }
+    }
+  }
+]
