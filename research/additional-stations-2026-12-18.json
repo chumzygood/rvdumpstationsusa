@@ -1,0 +1,69 @@
+[
+  {
+    "id": "tra-wolf-creek-park",
+    "property_name": "Wolf Creek Park (Trinity River Authority, Lake Livingston)",
+    "name": "Wolf Creek Park (Trinity River Authority, Lake Livingston) — RV dump station",
+    "operator": "Trinity River Authority of Texas (TRA)",
+    "source_type": "local_government",
+    "state": "Texas",
+    "state_code": "TX",
+    "city": "Coldspring",
+    "address": {
+      "street": "21 Wolf Creek Rd.",
+      "city": "Coldspring",
+      "region": "TX",
+      "postal_code": "77331",
+      "country": "US",
+      "precision": "Park address published on the TRA Wolf Creek Park Campsite Map page (“Wolf Creek Park 21 Wolf Creek Rd. Coldspring, Texas 77331”); the exact dump-station location within the park is not published. Park phone 936-653-4312."
+    },
+    "last_checked": "2026-12-18",
+    "verification_scope": "Official Trinity River Authority Wolf Creek Park rules require wastewater to be disposed of “in a sewer connection or at the dump station.” Not an on-site inspection or confirmation that it is open today. One record per property.",
+    "park_status": "Operating status not confirmed; check operator",
+    "alerts": [],
+    "source_url": "https://trinityra.org/recreation/park_rules.php",
+    "operator_url": "https://trinityra.org/recreation/wolf_creek_park.php",
+    "sources": [
+      {
+        "url": "https://trinityra.org/recreation/park_rules.php",
+        "snapshot": "research/tra-wolf-creek-park-rules-2026-12-18.txt",
+        "sha256": "4b8f7e755bbdf523d587a73adccce27a79788bb0483adc9034f01b2e1d169496",
+        "capture_method": "Direct HTTPS request to the public official TRA page on 2026-12-18; visible text frozen.",
+        "type": "local_government",
+        "supports": [
+          "dump_station"
+        ],
+        "evidence": "TRA Wolf Creek Park Rules: “All wastewater (gray or black) must be disposed of properly in a sewer connection or at the dump station.” The same rules name the park (“Swimming is permitted only in the designated swimming area at Wolf Creek Park.”), and the Recreation section’s related pages are Wolf Creek Park pages."
+      },
+      {
+        "url": "https://trinityra.org/recreation/campsite_map.php",
+        "snapshot": "research/tra-wolf-creek-campsite-map-2026-12-18.txt",
+        "sha256": "1a64a1a437b5401e22118cb679019f521e38c19fa625eb2c80af15a9934fb4c7",
+        "capture_method": "Direct HTTPS request to the public official TRA page on 2026-12-18; visible text frozen.",
+        "type": "local_government",
+        "supports": [
+          "location"
+        ],
+        "evidence": "TRA Wolf Creek Park Campsite Map page, Directions: “Wolf Creek Park 21 Wolf Creek Rd. Coldspring, Texas 77331 936-653-4312”."
+      },
+      {
+        "url": "https://trinityra.org/recreation/reservations.php",
+        "snapshot": "research/tra-wolf-creek-reservations-2026-12-18.txt",
+        "sha256": "e3999d995eb0653f29cfb8cc30a4a31d85632cb711fcfc29c0407986c7fd5bcb",
+        "capture_method": "Direct HTTPS request to the public official TRA page on 2026-12-18; visible text frozen.",
+        "type": "local_government",
+        "supports": [
+          "seasonal",
+          "park_information"
+        ],
+        "evidence": "TRA Wolf Creek Park Reservations page: “Wolf Creek Park's camping season is March 1 through Nov. 30.” Day use: “You may purchase a Day Pass Monday (providing the Monday is not a holiday) through Thursday for day use at $5.00 per person.” (a day-use pass, not a statement about dump-station use by non-campers). No dump fee, dump hours or non-camper dump rule is published."
+      }
+    ],
+    "question_overrides": {
+      "seasonal": {
+        "status": "documented",
+        "answer": "TRA: “Wolf Creek Park's camping season is March 1 through Nov. 30.” (park camping season; a separate dump-station season is not stated).",
+        "source_url": "https://trinityra.org/recreation/reservations.php"
+      }
+    }
+  }
+]
