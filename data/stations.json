@@ -20992,6 +20992,382 @@
           "source_url": null
         }
       }
+    },
+    {
+      "id": "hemphill-county-recreation-park",
+      "property_name": "Hemphill County Recreation Park (Hemphill County)",
+      "name": "Hemphill County Recreation Park (Hemphill County) — RV dump station",
+      "operator": "Hemphill County",
+      "source_type": "local_government",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Canadian",
+      "address": {
+        "street": null,
+        "city": "Canadian",
+        "region": "TX",
+        "postal_code": null,
+        "country": "US",
+        "precision": "The County page says only that the park “is located on North 6th Street across from the Rodeo Grounds” (no street number or ZIP). County Judge's Office 806-323-6521."
+      },
+      "last_checked": "2026-12-25",
+      "verification_scope": "Official Hemphill County Parks and Recreation page says the Recreation Park has “a sewage dump on site.” Not an on-site inspection or confirmation that it is open today. One record per property.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://www.co.hemphill.tx.us/page/hemphill.parks.rec",
+      "operator_url": "https://www.co.hemphill.tx.us/page/hemphill.parks.rec",
+      "sources": [
+        {
+          "url": "https://www.co.hemphill.tx.us/page/hemphill.parks.rec",
+          "snapshot": "research/hemphill-county-recreation-park-2026-12-25.txt",
+          "sha256": "5618f84920928b517d6bf3ef880b42495fdbbe678e4220661aab3c6604669ef9",
+          "capture_method": "Direct HTTPS request to the public official page on 2026-12-25; visible text frozen.",
+          "type": "local_government",
+          "supports": [
+            "dump_station",
+            "location"
+          ],
+          "evidence": "Hemphill County Parks and Recreation page: “The main area is the Hemphill County Recreation Park. This park is located on North 6th Street across from the Rodeo Grounds.” “There are 26 RV slots available with water, electricity and a sewage dump on site.” “The cost is $20 per night with a maximum stay of 5 nights.” (camping cost, not a dump fee). The County's second area, Lake Marvin, “This site has a few camping and RV areas, but only has water and electricity available.” County Judge's Office 806-323-6521. No dump fee, dump hours or non-camper rule is published."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "jacksonville-lake-jacksonville-campgrounds",
+      "property_name": "Lake Jacksonville Campgrounds (City of Jacksonville)",
+      "name": "Lake Jacksonville Campgrounds (City of Jacksonville) — RV sewer dump station",
+      "operator": "City of Jacksonville Parks and Recreation",
+      "source_type": "local_government",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Jacksonville",
+      "address": {
+        "street": "2703 Byrd Road",
+        "city": "Jacksonville",
+        "region": "TX",
+        "postal_code": null,
+        "country": "US",
+        "precision": "Address printed on the City of Jacksonville “Lake Jacksonville Campgrounds” map (“2703 Byrd Road”, printed under the “Lake Jacksonville” title); ZIP not published there. The map says the dump station is “by the park entrance.” Reservations (Mon–Fri 8 a.m.–4 p.m.) (903) 625-5626."
+      },
+      "last_checked": "2026-12-25",
+      "verification_scope": "Official City of Jacksonville Lake Jacksonville Campgrounds map says the camping area has “a RV sewer dump station by the park entrance.” Not an on-site inspection or confirmation that it is open today. One record per property.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://jacksonvilletx.org/DocumentCenter/View/117/Lake-Jacksonville-Campgrounds-Map-PDF",
+      "operator_url": "https://jacksonvilletx.org/DocumentCenter/View/117/Lake-Jacksonville-Campgrounds-Map-PDF",
+      "sources": [
+        {
+          "url": "https://jacksonvilletx.org/DocumentCenter/View/117/Lake-Jacksonville-Campgrounds-Map-PDF",
+          "snapshot": "research/lake-jacksonville-campgrounds-map-2026-12-25.txt",
+          "sha256": "bfd3cf790429f0e2aa88fa55cb414d13d7633b77253f2871c247ee7dd4f42bfb",
+          "capture_method": "Direct HTTPS request to the public official City of Jacksonville PDF on 2026-12-25; text extracted with pdftotext and frozen (PDF kept alongside).",
+          "type": "local_government",
+          "supports": [
+            "dump_station",
+            "location"
+          ],
+          "evidence": "City of Jacksonville “Lake Jacksonville Campgrounds” map (PDF on jacksonvilletx.org): “The City of Jacksonville maintains the Lake Jacksonvile Recreational area” … “The camping area also has restroom facilities with showers for the campers and a RV sewer dump station by the park entrance.” Address on the map: “2703 Byrd Road” (printed beneath the “Lake Jacksonville” title). “For Reservations, Contact Us Monday-Friday 8 a.m. – 4 p.m. at (903) 625-5626”. Nightly camping prices are listed; no dump fee, dump hours or non-camper rule is published."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "graham-eddleman-park",
+      "property_name": "Eddleman Park (City of Graham)",
+      "name": "Eddleman Park (City of Graham) — RV dump station",
+      "operator": "City of Graham Parks",
+      "source_type": "local_government",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Graham",
+      "address": {
+        "street": "130 Boat Ramp Road",
+        "city": "Graham",
+        "region": "TX",
+        "postal_code": "76450",
+        "country": "US",
+        "precision": "Park address published on the City of Graham Parks page (“Located: 130 Boat Ramp Road, Graham, Texas 76450”). Parks questions 940.549.3322 or 940.549.3323."
+      },
+      "last_checked": "2026-12-25",
+      "verification_scope": "Official City of Graham Parks page lists “Sewer Dump Station Available” for Eddleman Park. Not an on-site inspection or confirmation that it is open today. One record per property.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://www.cityofgrahamtexas.com/parks/",
+      "operator_url": "https://www.cityofgrahamtexas.com/parks/",
+      "sources": [
+        {
+          "url": "https://www.cityofgrahamtexas.com/parks/",
+          "snapshot": "research/graham-eddleman-park-2026-12-25.txt",
+          "sha256": "ee99ac6c494e5245087bb241cd15c295d4b56965389611a17c7258f3aaf486c8",
+          "capture_method": "Direct HTTPS request to the public official page on 2026-12-25; visible text frozen.",
+          "type": "local_government",
+          "supports": [
+            "dump_station",
+            "location"
+          ],
+          "evidence": "City of Graham Parks page, Parks and Amenities: “Eddleman Park – Overnight Camping-10 Tent Spaces, 12 RV Spaces, Electric/Water Hook-ups, No Direct Sewer Hook-ups – Sewer Dump Station Available Located: 130 Boat Ramp Road, Graham, Texas 76450” “Camping Cost $20.00/day or $120.00/week.” (camping cost, not a dump fee). “For park questions, please call 940.549.3322 or 940.549.3323.” No dump fee, dump hours or non-camper rule is published."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "ballinger-city-park",
+      "property_name": "Ballinger City Park (City of Ballinger)",
+      "name": "Ballinger City Park (City of Ballinger) — RV dump station",
+      "operator": "City of Ballinger",
+      "source_type": "local_government",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Ballinger",
+      "address": {
+        "street": "120 Crosson Ave.",
+        "city": "Ballinger",
+        "region": "TX",
+        "postal_code": null,
+        "country": "US",
+        "precision": "Park address published on the City of Ballinger Parks and Recreation page (“located on the banks of Elm Creek at 120 Crosson Ave.”); ZIP not published there. The dump station is “on the left side when exiting the park toward Park Street.” City Hall 325-365-3511."
+      },
+      "last_checked": "2026-12-25",
+      "verification_scope": "Official City of Ballinger Parks and Recreation page says “A public RV dump station” is in Ballinger City Park. Not an on-site inspection or confirmation that it is open today. One record per property.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://www.baltx.org/parks-and-recreation",
+      "operator_url": "https://www.baltx.org/parks-and-recreation",
+      "sources": [
+        {
+          "url": "https://www.baltx.org/parks-and-recreation",
+          "snapshot": "research/ballinger-parks-and-recreation-2026-12-25.txt",
+          "sha256": "63ac92fe9cb12ba0bb0c9fe32d68780b2311859487ec47ba32997ce9ff2ccb0b",
+          "capture_method": "Direct HTTPS request to the public official page on 2026-12-25; visible text frozen.",
+          "type": "local_government",
+          "supports": [
+            "dump_station",
+            "location"
+          ],
+          "evidence": "City of Ballinger Parks and Recreation page: “Ballinger has a 20-acre city park located on the banks of Elm Creek at 120 Crosson Ave.” “The Ballinger City Park offers convenient RV connections and facilities for $20 per day.” (RV site rate, not a dump fee). “A public RV dump station is located on the left side when exiting the park toward Park Street.” No dump fee, dump hours or non-camper rule is published."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "ballinger-municipal-lake",
+      "property_name": "Ballinger Municipal Lake RV Sites (City of Ballinger)",
+      "name": "Ballinger Municipal Lake RV Sites (City of Ballinger) — RV dump station",
+      "operator": "City of Ballinger",
+      "source_type": "local_government",
+      "state": "Texas",
+      "state_code": "TX",
+      "city": "Ballinger",
+      "address": {
+        "street": null,
+        "city": "Ballinger",
+        "region": "TX",
+        "postal_code": null,
+        "country": "US",
+        "precision": "No street address published; the City page says “Ballinger Lake is located about 4 miles west of town near the intersection of FM 2111 and County Road 289.” The dump station is “near the restrooms.” City Hall 325-365-3511."
+      },
+      "last_checked": "2026-12-25",
+      "verification_scope": "Official City of Ballinger Parks and Recreation page says “a dump station is available near the restrooms” at the Ballinger Municipal Lake RV sites. Not an on-site inspection or confirmation that it is open today. One record per property.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [],
+      "source_url": "https://www.baltx.org/parks-and-recreation",
+      "operator_url": "https://www.baltx.org/parks-and-recreation",
+      "sources": [
+        {
+          "url": "https://www.baltx.org/parks-and-recreation",
+          "snapshot": "research/ballinger-parks-and-recreation-2026-12-25.txt",
+          "sha256": "63ac92fe9cb12ba0bb0c9fe32d68780b2311859487ec47ba32997ce9ff2ccb0b",
+          "capture_method": "Direct HTTPS request to the public official page on 2026-12-25; visible text frozen.",
+          "type": "local_government",
+          "supports": [
+            "dump_station",
+            "location",
+            "seasonal"
+          ],
+          "evidence": "City of Ballinger Parks and Recreation page, Ballinger Municipal Lake RV Sites: “Ballinger Lake is located about 4 miles west of town near the intersection of FM 2111 and County Road 289.” “All campsites include water, and a dump station is available near the restrooms.” “Seasonal Notice: The RV area at Ballinger Municipal Lake is closed from December 1 to March 1 each year due to cold weather.” “Please call City Hall at 325-365-3511 for availability.” No dump fee, dump hours or non-camper rule is published."
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "documented",
+          "answer": "City of Ballinger: “The RV area at Ballinger Municipal Lake is closed from December 1 to March 1 each year due to cold weather.” (RV-area closure; a separate dump-station season is not stated).",
+          "source_url": "https://www.baltx.org/parks-and-recreation"
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
     }
   ]
 }
