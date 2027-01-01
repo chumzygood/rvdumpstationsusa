@@ -47,3 +47,7 @@ Potential clearly labeled featured positions for campgrounds/RV parks after usef
 Rendered mobile/desktop visual verification and independent multi-model persona testing were unavailable to this executor; do not claim they passed. Responsive code, target sizes, navigation, source checks, schemas, canonical/sitemap/robots rules and offline acceptance checks were improved/tested where possible. UI-REVIEW.md records the exact limitations.
 
 Next content work: deepen access/fee evidence, verify more private operators and official government stations, then expand to additional states without publishing empty pages. No contacting operators without separate permission.
+
+## January 1, 2027 update
+
+Oklahoma published as the second live state with 8 U.S. Army Corps of Engineers campgrounds verified through Recreation.gov. Inventory: 257 properties (249 Texas, 8 Oklahoma).

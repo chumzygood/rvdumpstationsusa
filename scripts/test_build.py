@@ -10,7 +10,8 @@ assert len(S)>=50 and len({s['id'] for s in S})==len(S)
 parks={p['idname']:p for p in json.loads((R/'research/texas-official.json').read_text())}
 hosts={'tpwd.texas.gov','www.swf-wc.usace.army.mil','www.loves.com','www.ta-petro.com','pilotcompany.com','www.recreation.gov','www.nps.gov','parks.traviscountytx.gov','greenvilletx.gov','www.nuecesco.com','www.nuecesbeachparks.com','lcraparks.com','www.drippingspringstx.gov','www.gbra.org','www.brackenridgepark.com','borgertx.gov','www.bradytx.us','www.wichitafallstx.gov','www.victoriatx.org','www.ci.dumas.tx.us','www.levellandtexas.org','www.city-of-muleshoe.com','www.cityofpampa.org','www.austintexas.gov','www.kerrvilletx.gov','www.cityoflewisville.com','trinityra.org','www.co.hemphill.tx.us','jacksonvilletx.org','www.cityofgrahamtexas.com','www.baltx.org'}
 for s in S:
- assert s['last_checked'] in ('2026-11-10','2026-11-11','2026-11-12','2026-11-13','2026-11-14','2026-11-15','2026-11-16','2026-11-17','2026-11-18','2026-11-20','2026-11-21','2026-11-22','2026-11-23','2026-11-24','2026-11-25','2026-11-26','2026-11-29','2026-11-30','2026-12-01','2026-12-02','2026-12-03','2026-12-04','2026-12-05','2026-12-06','2026-12-07','2026-12-08','2026-12-09','2026-12-10','2026-12-11','2026-12-12','2026-12-13','2026-12-14','2026-12-16','2026-12-18','2026-12-25')
+ assert s['last_checked'] in ('2026-11-10','2026-11-11','2026-11-12','2026-11-13','2026-11-14','2026-11-15','2026-11-16','2026-11-17','2026-11-18','2026-11-20','2026-11-21','2026-11-22','2026-11-23','2026-11-24','2026-11-25','2026-11-26','2026-11-29','2026-11-30','2026-12-01','2026-12-02','2026-12-03','2026-12-04','2026-12-05','2026-12-06','2026-12-07','2026-12-08','2026-12-09','2026-12-10','2026-12-11','2026-12-12','2026-12-13','2026-12-14','2026-12-16','2026-12-18','2026-12-25','2027-01-01')
+ assert (s['state'],s['state_code']) in [('Texas','TX'),('Oklahoma','OK')] and s['address']['region']==s['state_code']
  assert s['source_type'] in ['state_park_agency','federal_usace','federal_usfs','federal_nps','travel_center_operator','local_government']
  if s['source_type']=='local_government':assert all(urlparse(v['url']).hostname in ('parks.traviscountytx.gov','greenvilletx.gov','www.nuecesco.com','www.nuecesbeachparks.com','lcraparks.com','www.drippingspringstx.gov','www.gbra.org','www.brackenridgepark.com','borgertx.gov','www.bradytx.us','www.wichitafallstx.gov','www.victoriatx.org','www.ci.dumas.tx.us','www.levellandtexas.org','www.city-of-muleshoe.com','www.cityofpampa.org','www.austintexas.gov','www.kerrvilletx.gov','www.cityoflewisville.com','trinityra.org','www.co.hemphill.tx.us','jacksonvilletx.org','www.cityofgrahamtexas.com','www.baltx.org') and v['type']=='local_government' and 'sha256' in v for v in s['sources'])
  if s['source_type']=='state_park_agency':
@@ -57,8 +58,12 @@ for f in OUT.rglob('*.html'):
   assert q.exists(),(f,u)
  if 'stations' in f.parts:assert any(x.get('@type')=='Place' and x.get('url')==p.canonical for x in p.schema)
  assert 'https://tossmap.com/' in f.read_text()
+ rel=f.relative_to(OUT).as_posix()
+ expected='/' if rel=='index.html' else '/'+rel.removesuffix('index.html')
+ if not is404:assert p.canonical==DOMAIN+expected,(f,p.canonical)
 site=ET.parse(OUT/'sitemap.xml');locs={x.text for x in site.findall('.//{*}loc')}
 assert locs==canonicals and len(locs)==len(canonicals)
+assert len(site.findall('.//{*}loc'))==len(locs),'Duplicate sitemap URLs'
 assert not (OUT/'CNAME').exists() or not (OUT/'CNAME').read_text().strip()
 assert 'Disallow: /' not in (OUT/'robots.txt').read_text()
 assert DOMAIN+'/sitemap.xml' in (OUT/'robots.txt').read_text()

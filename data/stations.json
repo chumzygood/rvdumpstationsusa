@@ -7659,6 +7659,17 @@
             "location"
           ],
           "evidence": "Cedar Ridge Park is a campground located on the east side of the lake. Sanitary dump stations are available at each side of the park. "
+        },
+        {
+          "url": "https://www.recreation.gov/camping/campgrounds/232546",
+          "snapshot": "research/recgov-232546-2027-01-01.json",
+          "sha256": "ca855ed28cbeaea881e3b587b930e62dea948216ce6f6c3681106ec4368fc188",
+          "capture_method": "Direct HTTPS request to the public Recreation.gov campground record (api/camps/campgrounds/232546) on 2027-01-01.",
+          "type": "federal_usace",
+          "supports": [
+            "potable_water"
+          ],
+          "evidence": "Recreation.gov facility record for CEDAR RIDGE (TX) (checked 2027-01-01): “The park offers 2 RV dump stations (W/ Non-Potable water).”"
         }
       ],
       "questions": {
@@ -7668,9 +7679,9 @@
           "source_url": null
         },
         "potable_water": {
-          "status": "unknown",
-          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
-          "source_url": null
+          "status": "documented",
+          "answer": "The dump station has non-potable water. Recreation.gov (checked 2027-01-01): “The park offers 2 RV dump stations (W/ Non-Potable water).”",
+          "source_url": "https://www.recreation.gov/camping/campgrounds/232546"
         },
         "non_guest_access": {
           "status": "unknown",
@@ -7734,6 +7745,17 @@
             "location"
           ],
           "evidence": "Live Oak Ridge Park is located on the east shore of the lake adjacent to the Belton Lake Dam. A sanitary dump station is conveniently located within the park. "
+        },
+        {
+          "url": "https://www.recreation.gov/camping/campgrounds/232626",
+          "snapshot": "research/recgov-232626-2027-01-01.json",
+          "sha256": "35338f93b6f56ac0e408b47e5cc44a0f4dc9d16c280743d356fde63be39a5855",
+          "capture_method": "Direct HTTPS request to the public Recreation.gov campground record (api/camps/campgrounds/232626) on 2027-01-01.",
+          "type": "federal_usace",
+          "supports": [
+            "potable_water"
+          ],
+          "evidence": "Recreation.gov facility record for LIVE OAK RIDGE (checked 2027-01-01): “1 Dump Station w/ Non-Potable Water”"
         }
       ],
       "questions": {
@@ -7743,9 +7765,9 @@
           "source_url": null
         },
         "potable_water": {
-          "status": "unknown",
-          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
-          "source_url": null
+          "status": "documented",
+          "answer": "The dump station has non-potable water. Recreation.gov (checked 2027-01-01): “1 Dump Station w/ Non-Potable Water”",
+          "source_url": "https://www.recreation.gov/camping/campgrounds/232626"
         },
         "non_guest_access": {
           "status": "unknown",
@@ -7894,6 +7916,17 @@
             "location"
           ],
           "evidence": "White Flint Park is peaceful campground located along the western shores on the upper part of Belton Lake. The park closes during the winter season from November 1 through March 1 but the park's boat ramp remains open year-round. Included in the park is a waterborne restroom with showers, a sanitary dump station conveniently located near the entrance to the park and a 2-lane boat ramp with restroom that is open to both campers and for day use. "
+        },
+        {
+          "url": "https://www.recreation.gov/camping/campgrounds/234199",
+          "snapshot": "research/recgov-234199-2027-01-01.json",
+          "sha256": "1d7a4b90647c232b9494524876e2e3318beef45095f3933c6486fedf8202ef17",
+          "capture_method": "Direct HTTPS request to the public Recreation.gov campground record (api/camps/campgrounds/234199) on 2027-01-01.",
+          "type": "federal_usace",
+          "supports": [
+            "potable_water"
+          ],
+          "evidence": "Recreation.gov facility record for WHITE FLINT PARK (checked 2027-01-01): “The park offers 1 RV dump station (W/ Non-Potable water).”"
         }
       ],
       "questions": {
@@ -7903,9 +7936,9 @@
           "source_url": null
         },
         "potable_water": {
-          "status": "unknown",
-          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
-          "source_url": null
+          "status": "documented",
+          "answer": "The dump station has non-potable water. Recreation.gov (checked 2027-01-01): “The park offers 1 RV dump station (W/ Non-Potable water).”",
+          "source_url": "https://www.recreation.gov/camping/campgrounds/234199"
         },
         "non_guest_access": {
           "status": "unknown",
@@ -10481,13 +10514,24 @@
             "location"
           ],
           "evidence": "“There are not sewer hook-ups at the campsite, but there is a dump station located near the park entrance.”"
+        },
+        {
+          "url": "https://www.swf-wc.usace.army.mil/lavon/Recreation/Fees.shtml",
+          "snapshot": "research/usace-lavon-fees-2027-01-01.txt",
+          "sha256": "353f0d119d087dc886e91a674eef897ac00ea6da39e111f0ced1759b6481b5b9",
+          "capture_method": "Direct HTTPS request to the public official page on 2027-01-01; visible text frozen.",
+          "type": "federal_usace",
+          "supports": [
+            "fee"
+          ],
+          "evidence": "USACE Lavon Lake fees table (checked 2027-01-01) lists “Dump Station Fee” as a use fee: $5.00 in the “Nightly Rate” column and “Free” in the “With Discount” column. This is the lake-wide fee table; confirm the applicable charge and discount eligibility with the operator."
         }
       ],
       "questions": {
         "fee": {
-          "status": "unknown",
-          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
-          "source_url": null
+          "status": "documented",
+          "answer": "USACE Lavon Lake fees table (checked 2027-01-01) lists “Dump Station Fee” as a use fee: $5.00 in the “Nightly Rate” column and “Free” in the “With Discount” column. This is the lake-wide fee table; confirm the applicable charge and discount eligibility with the operator.",
+          "source_url": "https://www.swf-wc.usace.army.mil/lavon/Recreation/Fees.shtml"
         },
         "potable_water": {
           "status": "unknown",
@@ -21351,6 +21395,663 @@
           "status": "documented",
           "answer": "City of Ballinger: “The RV area at Ballinger Municipal Lake is closed from December 1 to March 1 each year due to cold weather.” (RV-area closure; a separate dump-station season is not stated).",
           "source_url": "https://www.baltx.org/parks-and-recreation"
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "usace-ok-fortgibson-blue-bill-point",
+      "property_name": "Blue Bill Point Campground — Fort Gibson Lake",
+      "name": "Blue Bill Point Campground — Fort Gibson Lake — RV dump station",
+      "operator": "U.S. Army Corps of Engineers",
+      "source_type": "federal_usace",
+      "state": "Oklahoma",
+      "state_code": "OK",
+      "city": "Wagoner",
+      "address": {
+        "street": "67260 S. 307 Rd.",
+        "city": "Wagoner",
+        "region": "OK",
+        "postal_code": "74467",
+        "country": "US",
+        "precision": "Campground address published on Recreation.gov: “Address for GPS: Blue Bill Point Campground, 67260 S. 307 Rd., Wagoner, Oklahoma 74467.” This is the property address, not the exact dump-station entrance."
+      },
+      "last_checked": "2027-01-01",
+      "verification_scope": "The federal reservation system (Recreation.gov) lists a dump station for this campground. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [
+        {
+          "text": "Recreation.gov: “Park gates are locked from 10 p.m. until 6 a.m. during peak season (April 1 - Sep. 30).” (gate hours, not confirmed dump-station hours).",
+          "url": "https://www.recreation.gov/camping/campgrounds/233429"
+        }
+      ],
+      "source_url": "https://www.recreation.gov/camping/campgrounds/233429",
+      "operator_url": "https://www.recreation.gov/camping/campgrounds/233429",
+      "sources": [
+        {
+          "url": "https://www.recreation.gov/camping/campgrounds/233429",
+          "snapshot": "research/recgov-233429-2027-01-01.json",
+          "sha256": "6c99c21709a335bb81686e2a309797909936b35d89311f3a254b8b46af82a6dc",
+          "capture_method": "Direct HTTPS request to the public Recreation.gov campground record (api/camps/campgrounds/233429) on 2027-01-01.",
+          "type": "federal_usace",
+          "supports": [
+            "dump_station",
+            "location",
+            "seasonal"
+          ],
+          "evidence": "Recreation.gov facility record for BLUE BILL POINT: “Amenities include flush and pit toilets, drinking water, showers, a dump station, playground, concrete cornhole pitch, 2 boat ramps and courtesy dock.” Location: “Blue Bill Point is located on the banks of Flat Rock Bay on tranquil Fort Gibson Lake in northeastern Oklahoma.” Directions: “Address for GPS: Blue Bill Point Campground, 67260 S. 307 Rd., Wagoner, Oklahoma 74467. From the intersection of US Highway 69 and State Highway 51 in Wagoner, Oklahoma, travel north on Highway 69 for 5.5 miles. Turn right on East 680 Road and travel east for 1 mile. Follow curve to the left and travel south for another mile. Follow curve to the right and travel east for an additional mile to park entrance. GPS Coordinates: 36.043153, -95.336889”"
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "documented",
+          "answer": "Recreation.gov: “This campground is open year-round” (campground season; a separate dump-station season is not stated).",
+          "source_url": "https://www.recreation.gov/camping/campgrounds/233429"
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "usace-ok-chouteau-afton-landing",
+      "property_name": "Afton Landing Campground — Arkansas River - Chouteau Lock and Dam",
+      "name": "Afton Landing Campground — Arkansas River - Chouteau Lock and Dam — RV dump station",
+      "operator": "U.S. Army Corps of Engineers",
+      "source_type": "federal_usace",
+      "state": "Oklahoma",
+      "state_code": "OK",
+      "city": "Arkansas River - Chouteau Lock and Dam area",
+      "address": {
+        "street": null,
+        "city": "Arkansas River - Chouteau Lock and Dam area",
+        "region": "OK",
+        "postal_code": null,
+        "country": "US",
+        "precision": "Street address not confirmed as the campground address (office, mailing, shared or conflicting addresses are not used). This is a named-area listing, not a precise-entrance claim; follow the official operator directions."
+      },
+      "last_checked": "2027-01-01",
+      "verification_scope": "The federal reservation system (Recreation.gov) lists a dump station for this campground. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [
+        {
+          "text": "Recreation.gov: “Campsites are only available March - October.”",
+          "url": "https://www.recreation.gov/camping/campgrounds/10119481"
+        }
+      ],
+      "source_url": "https://www.recreation.gov/camping/campgrounds/10119481",
+      "operator_url": "https://www.recreation.gov/camping/campgrounds/10119481",
+      "sources": [
+        {
+          "url": "https://www.recreation.gov/camping/campgrounds/10119481",
+          "snapshot": "research/recgov-10119481-2027-01-01.json",
+          "sha256": "a61c8b737ae7d3ab8143bc6a19f1af838e97d1677ee3353a03bc92f747f1564a",
+          "capture_method": "Direct HTTPS request to the public Recreation.gov campground record (api/camps/campgrounds/10119481) on 2027-01-01.",
+          "type": "federal_usace",
+          "supports": [
+            "dump_station",
+            "location",
+            "seasonal"
+          ],
+          "evidence": "Recreation.gov facility record for Afton Landing: “Amenities offered are vault toilet, drinking water, dump station, playground, boat ramp and courtesy dock.” Location: “approximately 6 miles west of Wagoner, OK.”"
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "documented",
+          "answer": "Recreation.gov: “Campsites are only available March - October.” (campsite season; a separate dump-station season is not stated).",
+          "source_url": "https://www.recreation.gov/camping/campgrounds/10119481"
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "usace-ok-eufaula-brooken-cove",
+      "property_name": "Brooken Cove Campground — Eufaula Lake",
+      "name": "Brooken Cove Campground — Eufaula Lake — RV dump station",
+      "operator": "U.S. Army Corps of Engineers",
+      "source_type": "federal_usace",
+      "state": "Oklahoma",
+      "state_code": "OK",
+      "city": "Eufaula Lake area",
+      "address": {
+        "street": null,
+        "city": "Eufaula Lake area",
+        "region": "OK",
+        "postal_code": null,
+        "country": "US",
+        "precision": "Street address not confirmed as the campground address (office, mailing, shared or conflicting addresses are not used). This is a named-area listing, not a precise-entrance claim; follow the official operator directions."
+      },
+      "last_checked": "2027-01-01",
+      "verification_scope": "The federal reservation system (Recreation.gov) lists a dump station for this campground. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [
+        {
+          "text": "Recreation.gov: “Gates open at 6AM and close at 10PM” (gate hours, not confirmed dump-station hours).",
+          "url": "https://www.recreation.gov/camping/campgrounds/233436"
+        },
+        {
+          "text": "Recreation.gov: “Turn around for dump station is limited for larger RVs, you may need to utliize the loop around the Sports Complex to approach from the correct direction for your rig.”",
+          "url": "https://www.recreation.gov/camping/campgrounds/233436"
+        }
+      ],
+      "source_url": "https://www.recreation.gov/camping/campgrounds/233436",
+      "operator_url": "https://www.recreation.gov/camping/campgrounds/233436",
+      "sources": [
+        {
+          "url": "https://www.recreation.gov/camping/campgrounds/233436",
+          "snapshot": "research/recgov-233436-2027-01-01.json",
+          "sha256": "c871e426f70c7aea545c49ad827cf17ca1a67fb51a06af5017b822f5673d4e16",
+          "capture_method": "Direct HTTPS request to the public Recreation.gov campground record (api/camps/campgrounds/233436) on 2027-01-01.",
+          "type": "federal_usace",
+          "supports": [
+            "dump_station",
+            "location",
+            "big_rig_access"
+          ],
+          "evidence": "Recreation.gov facility record for BROOKEN COVE: “Turn around for dump station is limited for larger RVs, you may need to utliize the loop around the Sports Complex to approach from the correct direction for your rig.” Location: “From Enterprise, Oklahoma, take Highway 71 north” Directions: “From Enterprise, Oklahoma, take Highway 71 north for 5 miles and follow signs to the campground.”"
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "documented",
+          "answer": "Recreation.gov: “Turn around for dump station is limited for larger RVs, you may need to utliize the loop around the Sports Complex to approach from the correct direction for your rig.”",
+          "source_url": "https://www.recreation.gov/camping/campgrounds/233436"
+        }
+      }
+    },
+    {
+      "id": "usace-ok-texoma-buncombe-creek",
+      "property_name": "Buncombe Creek Campground — Lake Texoma",
+      "name": "Buncombe Creek Campground — Lake Texoma — RV dump station",
+      "operator": "U.S. Army Corps of Engineers",
+      "source_type": "federal_usace",
+      "state": "Oklahoma",
+      "state_code": "OK",
+      "city": "Lake Texoma area",
+      "address": {
+        "street": null,
+        "city": "Lake Texoma area",
+        "region": "OK",
+        "postal_code": null,
+        "country": "US",
+        "precision": "Street address not confirmed as the campground address (office, mailing, shared or conflicting addresses are not used). This is a named-area listing, not a precise-entrance claim; follow the official operator directions."
+      },
+      "last_checked": "2027-01-01",
+      "verification_scope": "The federal reservation system (Recreation.gov) lists a dump station for this campground. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [
+        {
+          "text": "Recreation.gov: “Park Closes during the off season months from December 1 to March 31.”",
+          "url": "https://www.recreation.gov/camping/campgrounds/233444"
+        },
+        {
+          "text": "Recreation.gov: “Entrance gates are open from 6 a.m.-10 p.m.” (gate hours, not confirmed dump-station hours).",
+          "url": "https://www.recreation.gov/camping/campgrounds/233444"
+        }
+      ],
+      "source_url": "https://www.recreation.gov/camping/campgrounds/233444",
+      "operator_url": "https://www.recreation.gov/camping/campgrounds/233444",
+      "sources": [
+        {
+          "url": "https://www.recreation.gov/camping/campgrounds/233444",
+          "snapshot": "research/recgov-233444-2027-01-01.json",
+          "sha256": "77c77a3ad2920cd76625e1044aa5fe08281b95b622f9bb1ae685fb2197c551dd",
+          "capture_method": "Direct HTTPS request to the public Recreation.gov campground record (api/camps/campgrounds/233444) on 2027-01-01.",
+          "type": "federal_usace",
+          "supports": [
+            "dump_station",
+            "location",
+            "seasonal"
+          ],
+          "evidence": "Recreation.gov facility record for BUNCOMBE CREEK: “Two boat ramps, a dock and dump station are located on-site.” Location: “From Madill, OK, travel south on Highway 99” Directions: “From Madill, OK, travel south on Highway 99 for 17 miles to Willis, OK, then east for one mile on paved access road. Physical address: 1010 West Buncombe Creek Road, Willis, OK 75020.”"
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "documented",
+          "answer": "Recreation.gov: “Park Closes during the off season months from December 1 to March 31.” (park season; a separate dump-station season is not stated).",
+          "source_url": "https://www.recreation.gov/camping/campgrounds/233444"
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "usace-ok-canton-canadian",
+      "property_name": "Canadian Campground — Canton Lake",
+      "name": "Canadian Campground — Canton Lake — RV dump station",
+      "operator": "U.S. Army Corps of Engineers",
+      "source_type": "federal_usace",
+      "state": "Oklahoma",
+      "state_code": "OK",
+      "city": "Canton Lake area",
+      "address": {
+        "street": null,
+        "city": "Canton Lake area",
+        "region": "OK",
+        "postal_code": null,
+        "country": "US",
+        "precision": "Street address not confirmed as the campground address (office, mailing, shared or conflicting addresses are not used). This is a named-area listing, not a precise-entrance claim; follow the official operator directions."
+      },
+      "last_checked": "2027-01-01",
+      "verification_scope": "The federal reservation system (Recreation.gov) lists a dump station for this campground. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [
+        {
+          "text": "Recreation.gov: “From November - March, electricity will remain on and water will be off and only pit toilet restroom facilities will be available.”",
+          "url": "https://www.recreation.gov/camping/campgrounds/233447"
+        }
+      ],
+      "source_url": "https://www.recreation.gov/camping/campgrounds/233447",
+      "operator_url": "https://www.recreation.gov/camping/campgrounds/233447",
+      "sources": [
+        {
+          "url": "https://www.recreation.gov/camping/campgrounds/233447",
+          "snapshot": "research/recgov-233447-2027-01-01.json",
+          "sha256": "0e1d93dba50d8ee1e4ae54178bedbc368813ee5818a9ad26306f3f6400d4a982",
+          "capture_method": "Direct HTTPS request to the public Recreation.gov campground record (api/camps/campgrounds/233447) on 2027-01-01.",
+          "type": "federal_usace",
+          "supports": [
+            "dump_station",
+            "location"
+          ],
+          "evidence": "Recreation.gov facility record for CANADIAN: “Amenities include flush and pit toilets, showers, drinking water, 2 dump stations, three boat ramps and a playground.” Location: “From Canton, OK:” Directions: “From Canton, OK: Go .5 miles west on HWY 51, turn north on HWY 58A. Travel for 2.3 miles to a 3-way Stop. Continue straight (west) curving right to a 4 way Stop. Continue north a short distance, taking the right fork to the campground entrance.”"
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "usace-ok-texoma-caney-creek",
+      "property_name": "Caney Creek Campground — Lake Texoma",
+      "name": "Caney Creek Campground — Lake Texoma — RV dump station",
+      "operator": "U.S. Army Corps of Engineers",
+      "source_type": "federal_usace",
+      "state": "Oklahoma",
+      "state_code": "OK",
+      "city": "Lake Texoma area",
+      "address": {
+        "street": null,
+        "city": "Lake Texoma area",
+        "region": "OK",
+        "postal_code": null,
+        "country": "US",
+        "precision": "Street address not confirmed as the campground address (office, mailing, shared or conflicting addresses are not used). This is a named-area listing, not a precise-entrance claim; follow the official operator directions."
+      },
+      "last_checked": "2027-01-01",
+      "verification_scope": "The federal reservation system (Recreation.gov) lists a dump station for this campground. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [
+        {
+          "text": "Recreation.gov: “Some sites in Caney will be closed during the off season, pay boat launch fee at vault located at the front of the park. Park will be fully open starting April 1st.”",
+          "url": "https://www.recreation.gov/camping/campgrounds/233448"
+        },
+        {
+          "text": "Recreation.gov: “Entrance gates are open from 6 a.m.-10 p.m.” (gate hours, not confirmed dump-station hours).",
+          "url": "https://www.recreation.gov/camping/campgrounds/233448"
+        }
+      ],
+      "source_url": "https://www.recreation.gov/camping/campgrounds/233448",
+      "operator_url": "https://www.recreation.gov/camping/campgrounds/233448",
+      "sources": [
+        {
+          "url": "https://www.recreation.gov/camping/campgrounds/233448",
+          "snapshot": "research/recgov-233448-2027-01-01.json",
+          "sha256": "4eb3ced0f8d549b2bac8756ee33686ca73925bc1573c94c03a4ab8bd189852b8",
+          "capture_method": "Direct HTTPS request to the public Recreation.gov campground record (api/camps/campgrounds/233448) on 2027-01-01.",
+          "type": "federal_usace",
+          "supports": [
+            "dump_station",
+            "location",
+            "seasonal"
+          ],
+          "evidence": "Recreation.gov facility record for CANEY CREEK: “A boat ramp, dock, small playground and dump station are located on-site.” Location: “From Hwy 32 in Kingston, OK, take Donahoo Road south.” Directions: “From Hwy 32 in Kingston, OK, take Donahoo Road south. Follow signs 6 miles on paved access road to the campground.”"
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "documented",
+          "answer": "Recreation.gov: “Some sites in Caney will be closed during the off season, pay boat launch fee at vault located at the front of the park. Park will be fully open starting April 1st.” (park season; a separate dump-station season is not stated).",
+          "source_url": "https://www.recreation.gov/camping/campgrounds/233448"
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "usace-ok-tenkiller-chicken-creek",
+      "property_name": "Chicken Creek Campground — Tenkiller Ferry Lake",
+      "name": "Chicken Creek Campground — Tenkiller Ferry Lake — RV dump station",
+      "operator": "U.S. Army Corps of Engineers",
+      "source_type": "federal_usace",
+      "state": "Oklahoma",
+      "state_code": "OK",
+      "city": "Tenkiller Ferry Lake area",
+      "address": {
+        "street": null,
+        "city": "Tenkiller Ferry Lake area",
+        "region": "OK",
+        "postal_code": null,
+        "country": "US",
+        "precision": "Street address not confirmed as the campground address (office, mailing, shared or conflicting addresses are not used). This is a named-area listing, not a precise-entrance claim; follow the official operator directions."
+      },
+      "last_checked": "2027-01-01",
+      "verification_scope": "The federal reservation system (Recreation.gov) lists a dump station for this campground. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [
+        {
+          "text": "Recreation.gov: “Quiet hours: 10:00 pm - 6:00 am. Entrance gate will be closed during this time.” (gate hours, not confirmed dump-station hours).",
+          "url": "https://www.recreation.gov/camping/campgrounds/233457"
+        }
+      ],
+      "source_url": "https://www.recreation.gov/camping/campgrounds/233457",
+      "operator_url": "https://www.recreation.gov/camping/campgrounds/233457",
+      "sources": [
+        {
+          "url": "https://www.recreation.gov/camping/campgrounds/233457",
+          "snapshot": "research/recgov-233457-2027-01-01.json",
+          "sha256": "ee9ddd9a3b9569edbd3efa42f51b03f02971df3b9ea860038f2d7a93a6d99704",
+          "capture_method": "Direct HTTPS request to the public Recreation.gov campground record (api/camps/campgrounds/233457) on 2027-01-01.",
+          "type": "federal_usace",
+          "supports": [
+            "dump_station",
+            "location"
+          ],
+          "evidence": "Recreation.gov facility record for CHICKEN CREEK: “The park has flush toilets, hot showers, water hydrants, a swim beach, playground, dump station and a boat ramp complex.” Location: “From Gore, Oklahoma, go 17.5 miles northeast on Highway 100” Directions: “From Gore, Oklahoma, go 17.5 miles northeast on Highway 100, take the turn left and go 1.5 miles northwest on the paved access road. Follow signs into the campground.”"
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "hours": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "payment": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "big_rig_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        }
+      }
+    },
+    {
+      "id": "usace-ok-tenkiller-cookson-bend",
+      "property_name": "Cookson Bend Campground — Tenkiller Ferry Lake",
+      "name": "Cookson Bend Campground — Tenkiller Ferry Lake — RV dump station",
+      "operator": "U.S. Army Corps of Engineers",
+      "source_type": "federal_usace",
+      "state": "Oklahoma",
+      "state_code": "OK",
+      "city": "Tenkiller Ferry Lake area",
+      "address": {
+        "street": null,
+        "city": "Tenkiller Ferry Lake area",
+        "region": "OK",
+        "postal_code": null,
+        "country": "US",
+        "precision": "Street address not confirmed as the campground address (office, mailing, shared or conflicting addresses are not used). This is a named-area listing, not a precise-entrance claim; follow the official operator directions."
+      },
+      "last_checked": "2027-01-01",
+      "verification_scope": "The federal reservation system (Recreation.gov) lists a dump station for this campground. Not an on-site inspection or confirmation that it is open today. One record per property, not per lane or physical outlet.",
+      "park_status": "Operating status not confirmed; check operator",
+      "alerts": [
+        {
+          "text": "Recreation.gov: “Quiet hours: 10:00 pm - 6:00 am. Entrance gate will be closed during this time.” (gate hours, not confirmed dump-station hours).",
+          "url": "https://www.recreation.gov/camping/campgrounds/233464"
+        }
+      ],
+      "source_url": "https://www.recreation.gov/camping/campgrounds/233464",
+      "operator_url": "https://www.recreation.gov/camping/campgrounds/233464",
+      "sources": [
+        {
+          "url": "https://www.recreation.gov/camping/campgrounds/233464",
+          "snapshot": "research/recgov-233464-2027-01-01.json",
+          "sha256": "57428ec89c2454eff9bf94a834525dd499b89c79ac6e0cb749c7eedb4b4988f7",
+          "capture_method": "Direct HTTPS request to the public Recreation.gov campground record (api/camps/campgrounds/233464) on 2027-01-01.",
+          "type": "federal_usace",
+          "supports": [
+            "dump_station",
+            "location"
+          ],
+          "evidence": "Recreation.gov facility record for COOKSON BEND: “The park has waterborne restrooms with hot showers, drinking water, a dump station, swim beach, playground, and boat ramps.” Location: “From Tahlequah, OK go 17.5 miles southeast on Highway 82.” Directions: “From Tahlequah, OK go 17.5 miles southeast on Highway 82. Look for sings for Tenkiller and turn right, then go two miles west on the paved access road.”"
+        }
+      ],
+      "questions": {
+        "fee": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "potable_water": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "non_guest_access": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
+        },
+        "seasonal": {
+          "status": "unknown",
+          "answer": "Not confirmed in the checked official sources. Verify with the operator before traveling.",
+          "source_url": null
         },
         "hours": {
           "status": "unknown",

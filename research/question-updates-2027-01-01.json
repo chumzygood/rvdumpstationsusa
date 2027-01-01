@@ -1,0 +1,86 @@
+[
+  {
+    "id": "usace-belton-cedar-ridge-park",
+    "source": {
+      "url": "https://www.recreation.gov/camping/campgrounds/232546",
+      "snapshot": "research/recgov-232546-2027-01-01.json",
+      "sha256": "ca855ed28cbeaea881e3b587b930e62dea948216ce6f6c3681106ec4368fc188",
+      "capture_method": "Direct HTTPS request to the public Recreation.gov campground record (api/camps/campgrounds/232546) on 2027-01-01.",
+      "type": "federal_usace",
+      "supports": [
+        "potable_water"
+      ],
+      "evidence": "Recreation.gov facility record for CEDAR RIDGE (TX) (checked 2027-01-01): “The park offers 2 RV dump stations (W/ Non-Potable water).”"
+    },
+    "questions": {
+      "potable_water": {
+        "status": "documented",
+        "answer": "The dump station has non-potable water. Recreation.gov (checked 2027-01-01): “The park offers 2 RV dump stations (W/ Non-Potable water).”",
+        "source_url": "https://www.recreation.gov/camping/campgrounds/232546"
+      }
+    }
+  },
+  {
+    "id": "usace-belton-live-oak-ridge-park",
+    "source": {
+      "url": "https://www.recreation.gov/camping/campgrounds/232626",
+      "snapshot": "research/recgov-232626-2027-01-01.json",
+      "sha256": "35338f93b6f56ac0e408b47e5cc44a0f4dc9d16c280743d356fde63be39a5855",
+      "capture_method": "Direct HTTPS request to the public Recreation.gov campground record (api/camps/campgrounds/232626) on 2027-01-01.",
+      "type": "federal_usace",
+      "supports": [
+        "potable_water"
+      ],
+      "evidence": "Recreation.gov facility record for LIVE OAK RIDGE (checked 2027-01-01): “1 Dump Station w/ Non-Potable Water”"
+    },
+    "questions": {
+      "potable_water": {
+        "status": "documented",
+        "answer": "The dump station has non-potable water. Recreation.gov (checked 2027-01-01): “1 Dump Station w/ Non-Potable Water”",
+        "source_url": "https://www.recreation.gov/camping/campgrounds/232626"
+      }
+    }
+  },
+  {
+    "id": "usace-belton-white-flint-park",
+    "source": {
+      "url": "https://www.recreation.gov/camping/campgrounds/234199",
+      "snapshot": "research/recgov-234199-2027-01-01.json",
+      "sha256": "1d7a4b90647c232b9494524876e2e3318beef45095f3933c6486fedf8202ef17",
+      "capture_method": "Direct HTTPS request to the public Recreation.gov campground record (api/camps/campgrounds/234199) on 2027-01-01.",
+      "type": "federal_usace",
+      "supports": [
+        "potable_water"
+      ],
+      "evidence": "Recreation.gov facility record for WHITE FLINT PARK (checked 2027-01-01): “The park offers 1 RV dump station (W/ Non-Potable water).”"
+    },
+    "questions": {
+      "potable_water": {
+        "status": "documented",
+        "answer": "The dump station has non-potable water. Recreation.gov (checked 2027-01-01): “The park offers 1 RV dump station (W/ Non-Potable water).”",
+        "source_url": "https://www.recreation.gov/camping/campgrounds/234199"
+      }
+    }
+  },
+  {
+    "id": "usace-lavon-east-fork",
+    "source": {
+      "url": "https://www.swf-wc.usace.army.mil/lavon/Recreation/Fees.shtml",
+      "snapshot": "research/usace-lavon-fees-2027-01-01.txt",
+      "sha256": "353f0d119d087dc886e91a674eef897ac00ea6da39e111f0ced1759b6481b5b9",
+      "capture_method": "Direct HTTPS request to the public official page on 2027-01-01; visible text frozen.",
+      "type": "federal_usace",
+      "supports": [
+        "fee"
+      ],
+      "evidence": "USACE Lavon Lake fees table (checked 2027-01-01) lists “Dump Station Fee” as a use fee: $5.00 in the “Nightly Rate” column and “Free” in the “With Discount” column. This is the lake-wide fee table; confirm the applicable charge and discount eligibility with the operator."
+    },
+    "questions": {
+      "fee": {
+        "status": "documented",
+        "answer": "USACE Lavon Lake fees table (checked 2027-01-01) lists “Dump Station Fee” as a use fee: $5.00 in the “Nightly Rate” column and “Free” in the “With Discount” column. This is the lake-wide fee table; confirm the applicable charge and discount eligibility with the operator.",
+        "source_url": "https://www.swf-wc.usace.army.mil/lavon/Recreation/Fees.shtml"
+      }
+    }
+  }
+]

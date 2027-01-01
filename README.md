@@ -1,6 +1,6 @@
 # RV Dump Stations USA
 
-National official-source RV dump-station directory, starting with Texas.
+National official-source RV dump-station directory, starting with Texas and expanded to Oklahoma.
 Canonical domain: https://rvdumpstationsusa.com/ (pending registration). Temporarily served at https://chumzygood.github.io/rvdumpstationsusa/ until that domain is bought.
 
 ## Build
@@ -16,10 +16,11 @@ Python 3.10+. Seed/build/tests are offline and standard-library only. `docs/` is
 
 ## Structure and indexing
 
-- `/`: United States homepage; Texas live, all other states coming soon without empty pages.
+- `/`: United States homepage; Texas and Oklahoma live, all other states coming soon without empty pages.
 - `/texas/`: state directory and searchable inventory.
 - `/texas/cities/<locality>/`: substantive local listings, including explicitly labeled lake areas where municipal locality is unconfirmed.
 - `/texas/stations/<id>/`: property-level station facts, seven consistent questions and official evidence.
+- `/oklahoma/`, `/oklahoma/cities/<locality>/`, `/oklahoma/stations/<id>/`: corresponding Oklahoma directory and property pages.
 - `/about/`: methodology, independence, limits, and sister project TossMap.
 - `/404.html`: recovery page; noindex.
 
